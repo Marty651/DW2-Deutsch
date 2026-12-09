@@ -185,7 +185,7 @@
 		<IsFighterOnly>false</IsFighterOnly>
 		<Values>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.4</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.52</ComponentCountermeasuresBonus>
 				<ComponentTargetingBonus>0.2</ComponentTargetingBonus>
 				<CrewRequirement>20</CrewRequirement>
 				<PsychicDamage>15</PsychicDamage>
@@ -194,18 +194,23 @@
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<WeaponAreaEffectRange>600</WeaponAreaEffectRange>
 				<WeaponAreaBlastWaveSpeed>390</WeaponAreaBlastWaveSpeed>
+				<WeaponArmorBypass>1</WeaponArmorBypass>
 				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
 				<WeaponDamageType>AreaEffect</WeaponDamageType>
 				<WeaponEnergyPerShot>36</WeaponEnergyPerShot>
 				<WeaponFireRate>20</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
+				<WeaponInterceptComponentTargetingBonus>0.65</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptEnergyPerShot>18</WeaponInterceptEnergyPerShot>
+				<WeaponInterceptFireRate>20</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1400</WeaponInterceptRange>
 				<WeaponRange>2200</WeaponRange>
-				<WeaponRawDamage>32</WeaponRawDamage>
+				<WeaponShieldBypass>1</WeaponShieldBypass>
 				<WeaponSpeed>330</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
 			</ComponentStats>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.4</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.54</ComponentCountermeasuresBonus>
 				<ComponentTargetingBonus>0.2</ComponentTargetingBonus>
 				<CrewRequirement>20</CrewRequirement>
 				<PsychicDamage>30</PsychicDamage>
@@ -215,18 +220,23 @@
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<WeaponAreaEffectRange>680</WeaponAreaEffectRange>
 				<WeaponAreaBlastWaveSpeed>420</WeaponAreaBlastWaveSpeed>
+				<WeaponArmorBypass>1</WeaponArmorBypass>
 				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
 				<WeaponDamageType>AreaEffect</WeaponDamageType>
 				<WeaponEnergyPerShot>38</WeaponEnergyPerShot>
 				<WeaponFireRate>20</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
+				<WeaponInterceptComponentTargetingBonus>0.7</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptEnergyPerShot>19</WeaponInterceptEnergyPerShot>
+				<WeaponInterceptFireRate>20</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1640</WeaponInterceptRange>
 				<WeaponRange>2600</WeaponRange>
-				<WeaponRawDamage>36</WeaponRawDamage>
+				<WeaponShieldBypass>1</WeaponShieldBypass>
 				<WeaponSpeed>350</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
 			</ComponentStats>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.4</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.56</ComponentCountermeasuresBonus>
 				<ComponentTargetingBonus>0.2</ComponentTargetingBonus>
 				<CrewRequirement>20</CrewRequirement>
 				<PsychicDamage>60</PsychicDamage>
@@ -236,13 +246,18 @@
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<WeaponAreaEffectRange>750</WeaponAreaEffectRange>
 				<WeaponAreaBlastWaveSpeed>450</WeaponAreaBlastWaveSpeed>
+				<WeaponArmorBypass>1</WeaponArmorBypass>
 				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
 				<WeaponDamageType>AreaEffect</WeaponDamageType>
 				<WeaponEnergyPerShot>40</WeaponEnergyPerShot>
 				<WeaponFireRate>20</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
+				<WeaponInterceptComponentTargetingBonus>0.75</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptEnergyPerShot>20</WeaponInterceptEnergyPerShot>
+				<WeaponInterceptFireRate>20</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1875</WeaponInterceptRange>
 				<WeaponRange>3000</WeaponRange>
-				<WeaponRawDamage>40</WeaponRawDamage>
+				<WeaponShieldBypass>1</WeaponShieldBypass>
 				<WeaponSpeed>370</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
 			</ComponentStats>
@@ -463,7 +478,23 @@
 		<IsFighterOnly>false</IsFighterOnly>
 		<ResourcesRequired>
 			<ResourceQuantity>
+				<ResourceId>4</ResourceId> <!-- Argon -->
+				<Amount>1500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>13</ResourceId> <!-- Carbonite -->
+				<Amount>1500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
 				<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+				<Amount>1500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>5</ResourceId> <!-- Krypton -->
+				<Amount>1500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>9</ResourceId> <!-- Mebnar -->
 				<Amount>1500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
@@ -471,11 +502,7 @@
 				<Amount>1500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
-				<ResourceId>4</ResourceId> <!-- Argon -->
-				<Amount>1500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>5</ResourceId> <!-- Krypton -->
+				<ResourceId>12</ResourceId> <!-- Polymer -->
 				<Amount>1500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
@@ -484,18 +511,6 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>1500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>9</ResourceId> <!-- Mebnar -->
-				<Amount>1500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>1500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>13</ResourceId> <!-- Carbonite -->
 				<Amount>1500</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
@@ -512,7 +527,7 @@
 	</ComponentDefinition>
 	<ComponentDefinition>
 		<ComponentId>393</ComponentId> <!-- Inferno Torpedo [Ftr] -->
-		<Size>6</Size>
+		<Size>7</Size>
 		<Category>WeaponCloseIn</Category>
 		<Family>Torpedoes</Family>
 		<DisplayTextureNames>
@@ -666,22 +681,22 @@
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.64</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.66</ComponentCountermeasuresBonus>
 				<ComponentTargetingBonus>0.1</ComponentTargetingBonus>
 				<WeaponArmorBypass>0.6</WeaponArmorBypass>
 				<WeaponDamageFalloffRatio>0.3</WeaponDamageFalloffRatio>
 				<WeaponDamageType>Impact</WeaponDamageType>
 				<WeaponEnergyPerShot>21</WeaponEnergyPerShot>
-				<WeaponFireRate>1.1</WeaponFireRate>
+				<WeaponFireRate>3.2</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
-				<WeaponInterceptComponentTargetingBonus>0.55</WeaponInterceptComponentTargetingBonus>
-				<WeaponInterceptDamageFighter>13</WeaponInterceptDamageFighter>
-				<WeaponInterceptDamageSeeking>13</WeaponInterceptDamageSeeking>
+				<WeaponInterceptComponentTargetingBonus>0.45</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptDamageFighter>25</WeaponInterceptDamageFighter>
+				<WeaponInterceptDamageSeeking>25</WeaponInterceptDamageSeeking>
 				<WeaponInterceptEnergyPerShot>10.5</WeaponInterceptEnergyPerShot>
-				<WeaponInterceptFireRate>1.1</WeaponInterceptFireRate>
-				<WeaponInterceptRange>1140</WeaponInterceptRange>
-				<WeaponRange>1140</WeaponRange>
-				<WeaponRawDamage>25</WeaponRawDamage>
+				<WeaponInterceptFireRate>1.6</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1050</WeaponInterceptRange>
+				<WeaponRange>1050</WeaponRange>
+				<WeaponRawDamage>50</WeaponRawDamage>
 				<WeaponShieldBypass>-0.2</WeaponShieldBypass>
 				<WeaponSpeed>400</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
@@ -846,27 +861,27 @@
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.64</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.66</ComponentCountermeasuresBonus>
 				<CrewRequirement>5</CrewRequirement>
 				<StaticEnergyUsed>1</StaticEnergyUsed>
 				<WeaponArmorBypass>0.6</WeaponArmorBypass>
-				<WeaponBombardDamageInfrastructure>12</WeaponBombardDamageInfrastructure>
-				<WeaponBombardDamageMilitary>12</WeaponBombardDamageMilitary>
-				<WeaponBombardDamagePopulation>6</WeaponBombardDamagePopulation>
-				<WeaponBombardDamageQuality>6</WeaponBombardDamageQuality>
+				<WeaponBombardDamageInfrastructure>26</WeaponBombardDamageInfrastructure>
+				<WeaponBombardDamageMilitary>26</WeaponBombardDamageMilitary>
+				<WeaponBombardDamagePopulation>13</WeaponBombardDamagePopulation>
+				<WeaponBombardDamageQuality>13</WeaponBombardDamageQuality>
 				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
 				<WeaponDamageType>Impact</WeaponDamageType>
 				<WeaponEnergyPerShot>52</WeaponEnergyPerShot>
 				<WeaponFireRate>11</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
-				<WeaponInterceptComponentTargetingBonus>-0.1</WeaponInterceptComponentTargetingBonus>
-				<WeaponInterceptDamageFighter>50</WeaponInterceptDamageFighter>
-				<WeaponInterceptDamageSeeking>50</WeaponInterceptDamageSeeking>
+				<WeaponInterceptComponentTargetingBonus>0.55</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptDamageFighter>100</WeaponInterceptDamageFighter>
+				<WeaponInterceptDamageSeeking>100</WeaponInterceptDamageSeeking>
 				<WeaponInterceptEnergyPerShot>26</WeaponInterceptEnergyPerShot>
-				<WeaponInterceptFireRate>13.75</WeaponInterceptFireRate>
-				<WeaponInterceptRange>1750</WeaponInterceptRange>
+				<WeaponInterceptFireRate>11</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1400</WeaponInterceptRange>
 				<WeaponRange>3500</WeaponRange>
-				<WeaponRawDamage>100</WeaponRawDamage>
+				<WeaponRawDamage>200</WeaponRawDamage>
 				<WeaponShieldBypass>-0.2</WeaponShieldBypass>
 				<WeaponSpeed>400</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
@@ -1030,31 +1045,30 @@
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.64</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.66</ComponentCountermeasuresBonus>
 				<CrewRequirement>8</CrewRequirement>
 				<StaticEnergyUsed>2</StaticEnergyUsed>
 				<WeaponArmorBypass>0.6</WeaponArmorBypass>
-				<WeaponBombardDamageInfrastructure>12</WeaponBombardDamageInfrastructure>
-				<WeaponBombardDamageMilitary>12</WeaponBombardDamageMilitary>
-				<WeaponBombardDamagePopulation>6</WeaponBombardDamagePopulation>
-				<WeaponBombardDamageQuality>6</WeaponBombardDamageQuality>
+				<WeaponBombardDamageInfrastructure>52</WeaponBombardDamageInfrastructure>
+				<WeaponBombardDamageMilitary>52</WeaponBombardDamageMilitary>
+				<WeaponBombardDamagePopulation>26</WeaponBombardDamagePopulation>
+				<WeaponBombardDamageQuality>26</WeaponBombardDamageQuality>
 				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
 				<WeaponDamageType>Impact</WeaponDamageType>
-				<WeaponEnergyPerShot>52</WeaponEnergyPerShot>
+				<WeaponEnergyPerShot>104</WeaponEnergyPerShot>
 				<WeaponFireRate>11</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
-				<WeaponInterceptComponentTargetingBonus>-0.1</WeaponInterceptComponentTargetingBonus>
-				<WeaponInterceptDamageFighter>50</WeaponInterceptDamageFighter>
-				<WeaponInterceptDamageSeeking>50</WeaponInterceptDamageSeeking>
-				<WeaponInterceptEnergyPerShot>26</WeaponInterceptEnergyPerShot>
-				<WeaponInterceptFireRate>6.88</WeaponInterceptFireRate>
-				<WeaponInterceptRange>1750</WeaponInterceptRange>
+				<WeaponInterceptComponentTargetingBonus>0.55</WeaponInterceptComponentTargetingBonus>
+				<WeaponInterceptDamageFighter>200</WeaponInterceptDamageFighter>
+				<WeaponInterceptDamageSeeking>200</WeaponInterceptDamageSeeking>
+				<WeaponInterceptEnergyPerShot>52</WeaponInterceptEnergyPerShot>
+				<WeaponInterceptFireRate>11</WeaponInterceptFireRate>
+				<WeaponInterceptRange>1400</WeaponInterceptRange>
 				<WeaponRange>3500</WeaponRange>
-				<WeaponRawDamage>100</WeaponRawDamage>
+				<WeaponRawDamage>400</WeaponRawDamage>
 				<WeaponShieldBypass>-0.2</WeaponShieldBypass>
 				<WeaponSpeed>400</WeaponSpeed>
-				<WeaponVolleyAmount>2</WeaponVolleyAmount>
-				<WeaponVolleyFireRate>0.25</WeaponVolleyFireRate>
+				<WeaponVolleyAmount>1</WeaponVolleyAmount>
 			</ComponentStats>
 		</Values>
 		<Name>Inferno-Torpedo [M]</Name>
@@ -1216,21 +1230,21 @@
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ComponentCountermeasuresBonus>0.64</ComponentCountermeasuresBonus>
+				<ComponentCountermeasuresBonus>0.66</ComponentCountermeasuresBonus>
 				<CrewRequirement>12</CrewRequirement>
 				<StaticEnergyUsed>3</StaticEnergyUsed>
 				<WeaponArmorBypass>0.6</WeaponArmorBypass>
-				<WeaponBombardDamageInfrastructure>52</WeaponBombardDamageInfrastructure>
-				<WeaponBombardDamageMilitary>52</WeaponBombardDamageMilitary>
-				<WeaponBombardDamagePopulation>52</WeaponBombardDamagePopulation>
-				<WeaponBombardDamageQuality>52</WeaponBombardDamageQuality>
-				<WeaponDamageFalloffRatio>0.2</WeaponDamageFalloffRatio>
+				<WeaponBombardDamageInfrastructure>106</WeaponBombardDamageInfrastructure>
+				<WeaponBombardDamageMilitary>106</WeaponBombardDamageMilitary>
+				<WeaponBombardDamagePopulation>106</WeaponBombardDamagePopulation>
+				<WeaponBombardDamageQuality>106</WeaponBombardDamageQuality>
+				<WeaponDamageFalloffRatio>0.15</WeaponDamageFalloffRatio>
 				<WeaponDamageType>Impact</WeaponDamageType>
-				<WeaponEnergyPerShot>104</WeaponEnergyPerShot>
+				<WeaponEnergyPerShot>156</WeaponEnergyPerShot>
 				<WeaponFireRate>22</WeaponFireRate>
 				<WeaponFireType>Seeking</WeaponFireType>
-				<WeaponRange>3800</WeaponRange>
-				<WeaponRawDamage>400</WeaponRawDamage>
+				<WeaponRange>5250</WeaponRange>
+				<WeaponRawDamage>800</WeaponRawDamage>
 				<WeaponShieldBypass>-0.2</WeaponShieldBypass>
 				<WeaponSpeed>400</WeaponSpeed>
 				<WeaponVolleyAmount>1</WeaponVolleyAmount>
@@ -1250,7 +1264,23 @@
 		<IsFighterOnly>false</IsFighterOnly>
 		<ResourcesRequired>
 			<ResourceQuantity>
+				<ResourceId>4</ResourceId> <!-- Argon -->
+				<Amount>500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>13</ResourceId> <!-- Carbonite -->
+				<Amount>500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
 				<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+				<Amount>500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>5</ResourceId> <!-- Krypton -->
+				<Amount>500</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>9</ResourceId> <!-- Mebnar -->
 				<Amount>500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
@@ -1258,11 +1288,7 @@
 				<Amount>500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
-				<ResourceId>4</ResourceId> <!-- Argon -->
-				<Amount>500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>5</ResourceId> <!-- Krypton -->
+				<ResourceId>12</ResourceId> <!-- Polymer -->
 				<Amount>500</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
@@ -1271,18 +1297,6 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>9</ResourceId> <!-- Mebnar -->
-				<Amount>500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>500</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>13</ResourceId> <!-- Carbonite -->
 				<Amount>500</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>

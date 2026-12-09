@@ -3,6 +3,7 @@
 	<GameEvent>
 		<Name>Ruined Generic Vault 1</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -40,6 +41,7 @@
 	<GameEvent>
 		<Name>Ruined Generic Vault 2</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -77,6 +79,7 @@
 	<GameEvent>
 		<Name>Ruined Generic Vault 3</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -114,6 +117,7 @@
 	<GameEvent>
 		<Name>Ruined Generic Vault 4</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -151,6 +155,7 @@
 	<GameEvent>
 		<Name>Ruined Generic Vault 5</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>

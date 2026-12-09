@@ -9,15 +9,11 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -28,16 +24,20 @@
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<AdditionalRequirements>
 			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
-			<ResearchBonusAmount>0.7</ResearchBonusAmount>
+			<ResearchBonusAmount>0.5</ResearchBonusAmount>
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>32</Row>
+		<Row>35</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -85,7 +85,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>197</Row>
+		<Row>206</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -95,7 +95,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -133,11 +133,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>4</Column>
-		<Row>207</Row>
+		<Row>221</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>984</ResearchProjectId> <!-- Psychic Energy Detection -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -177,7 +177,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>205</Row>
+		<Row>219</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -225,7 +225,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>204</Row>
+		<Row>218</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -265,7 +265,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>204</Row>
+		<Row>218</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -305,7 +305,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>204</Row>
+		<Row>218</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -345,7 +345,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>205</Row>
+		<Row>219</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -385,7 +385,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>205</Row>
+		<Row>219</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -425,7 +425,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>205</Row>
+		<Row>219</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -465,7 +465,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>205</Row>
+		<Row>219</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -507,7 +507,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>206</Row>
+		<Row>220</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -543,7 +543,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>206</Row>
+		<Row>220</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -577,18 +577,6 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
@@ -596,12 +584,24 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>206</Row>
+		<Row>220</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -611,7 +611,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>889</ResearchProjectId> <!-- Advanced Amplifiers -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -653,11 +653,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>209</Row>
+		<Row>223</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>879</ResearchProjectId> <!-- Psychic Energy Manipulation -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -694,11 +694,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>208</Row>
+		<Row>222</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -735,11 +735,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>208</Row>
+		<Row>222</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>892</ResearchProjectId> <!-- Mind Shields -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -776,11 +776,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>208</Row>
+		<Row>222</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>893</ResearchProjectId> <!-- Area Mind Shields -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -817,11 +817,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>209</Row>
+		<Row>223</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -858,11 +858,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>209</Row>
+		<Row>223</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>895</ResearchProjectId> <!-- Psychic Resistance Training -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -899,11 +899,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>209</Row>
+		<Row>223</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>896</ResearchProjectId> <!-- Psychic Influence Detection -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -940,7 +940,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>209</Row>
+		<Row>223</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>894</ResearchProjectId> <!-- Psychic Feedback Devices -->
@@ -979,18 +979,6 @@
 			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
@@ -998,16 +986,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>210</Row>
+		<Row>224</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1037,18 +1037,6 @@
 			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
@@ -1056,16 +1044,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>210</Row>
+		<Row>224</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>899</ResearchProjectId> <!-- Psychic Defense Fields -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1095,18 +1095,6 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
@@ -1114,16 +1102,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>210</Row>
+		<Row>224</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>900</ResearchProjectId> <!-- Advanced Psychic Defense Fields -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1153,11 +1153,11 @@
 			<Money>8000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
 					<Amount>800</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>800</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -1165,11 +1165,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>4</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>986</ResearchProjectId> <!-- Genetic Investigations -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1191,11 +1191,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>182</Row>
+		<Row>191</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>902</ResearchProjectId> <!-- Genetic Engineering -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1223,7 +1223,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>178</Row>
+		<Row>187</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1233,7 +1233,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1258,7 +1258,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>178</Row>
+		<Row>187</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1268,7 +1268,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>904</ResearchProjectId> <!-- Rift Strider Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1293,7 +1293,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>178</Row>
+		<Row>187</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1303,7 +1303,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>905</ResearchProjectId> <!-- Advanced Rift Strider Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1328,7 +1328,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>179</Row>
+		<Row>188</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1338,7 +1338,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1375,7 +1375,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>179</Row>
+		<Row>188</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1385,7 +1385,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>907</ResearchProjectId> <!-- Gravillex Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1422,7 +1422,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>179</Row>
+		<Row>188</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1432,7 +1432,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>908</ResearchProjectId> <!-- Advanced Gravillex Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1469,7 +1469,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>180</Row>
+		<Row>189</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1479,7 +1479,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1504,7 +1504,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>180</Row>
+		<Row>189</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1514,7 +1514,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>910</ResearchProjectId> <!-- Ardilus Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1539,7 +1539,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>180</Row>
+		<Row>189</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1549,7 +1549,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>911</ResearchProjectId> <!-- Advanced Ardilus Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1574,7 +1574,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>181</Row>
+		<Row>190</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1584,7 +1584,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1609,7 +1609,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>181</Row>
+		<Row>190</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1619,7 +1619,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>913</ResearchProjectId> <!-- Vordikar Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1644,7 +1644,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>181</Row>
+		<Row>190</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1654,7 +1654,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>914</ResearchProjectId> <!-- Advanced Vordikar Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1679,7 +1679,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>182</Row>
+		<Row>191</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1689,12 +1689,12 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1719,7 +1719,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>182</Row>
+		<Row>191</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1729,7 +1729,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>916</ResearchProjectId> <!-- Rift Strider Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1754,7 +1754,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>182</Row>
+		<Row>191</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1764,7 +1764,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>917</ResearchProjectId> <!-- Advanced Rift Strider Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1789,7 +1789,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>183</Row>
+		<Row>192</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1799,12 +1799,12 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1841,7 +1841,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>184</Row>
+		<Row>193</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1851,12 +1851,12 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>903</ResearchProjectId> <!-- Interstellar Biology Studies -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>891</ResearchProjectId> <!-- Psychic Disruption -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -1879,11 +1879,11 @@
 			<Money>40500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -1891,7 +1891,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>181</Row>
+		<Row>190</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -1940,26 +1940,6 @@
 			<Money>12500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1250</Amount>
 				</ResourceQuantity>
@@ -1967,16 +1947,36 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1250</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>902</ResearchProjectId> <!-- Genetic Engineering -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2027,18 +2027,6 @@
 			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
@@ -2046,16 +2034,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>929</ResearchProjectId> <!-- Planetary Species Enhancements -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2095,18 +2095,6 @@
 			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
@@ -2114,16 +2102,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>930</ResearchProjectId> <!-- Enhanced Troops -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2149,18 +2149,6 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
@@ -2168,16 +2156,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>931</ResearchProjectId> <!-- Environment Resistant Troops -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2210,18 +2210,6 @@
 			<Money>40500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
@@ -2229,12 +2217,24 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>932</ResearchProjectId> <!-- Self-Sufficient Troops -->
@@ -2271,26 +2271,6 @@
 			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
@@ -2298,16 +2278,36 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>187</Row>
+		<Row>196</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>929</ResearchProjectId> <!-- Planetary Species Enhancements -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2358,26 +2358,6 @@
 			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
@@ -2385,16 +2365,36 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>187</Row>
+		<Row>196</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>934</ResearchProjectId> <!-- Enhanced Crew -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2445,11 +2445,11 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>12</ResourceId> <!-- Polymer -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -2457,11 +2457,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>187</Row>
+		<Row>196</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>935</ResearchProjectId> <!-- Radiation Resistant Crew -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2496,18 +2496,6 @@
 			<Money>40500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
@@ -2515,12 +2503,24 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>187</Row>
+		<Row>196</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>936</ResearchProjectId> <!-- Self-Sufficient Crew -->
@@ -2557,11 +2557,11 @@
 			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<ResourceId>7</ResourceId> <!-- Silicon -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -2569,11 +2569,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>188</Row>
+		<Row>197</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>929</ResearchProjectId> <!-- Planetary Species Enhancements -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2646,11 +2646,11 @@
 			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<ResourceId>7</ResourceId> <!-- Silicon -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -2658,11 +2658,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>188</Row>
+		<Row>197</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>938</ResearchProjectId> <!-- Enhanced Leaders -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2735,11 +2735,11 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<ResourceId>7</ResourceId> <!-- Silicon -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -2747,11 +2747,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>188</Row>
+		<Row>197</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>939</ResearchProjectId> <!-- Heroic Leaders -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2824,11 +2824,11 @@
 			<Money>40500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<ResourceId>7</ResourceId> <!-- Silicon -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -2836,7 +2836,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>188</Row>
+		<Row>197</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>940</ResearchProjectId> <!-- Legendary Leaders -->
@@ -2913,18 +2913,6 @@
 			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
@@ -2932,16 +2920,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1800</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1800</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>189</Row>
+		<Row>198</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>929</ResearchProjectId> <!-- Planetary Species Enhancements -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -2972,18 +2972,6 @@
 			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
@@ -2991,16 +2979,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>2450</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>2450</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>189</Row>
+		<Row>198</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>942</ResearchProjectId> <!-- Enhanced Population -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3031,18 +3031,6 @@
 			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>3200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
@@ -3050,16 +3038,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>3200</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>3200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>189</Row>
+		<Row>198</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>943</ResearchProjectId> <!-- Advanced Population -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3090,18 +3090,6 @@
 			<Money>40500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>4050</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
@@ -3109,12 +3097,24 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>4050</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>189</Row>
+		<Row>198</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>944</ResearchProjectId> <!-- Legendary Population -->
@@ -3157,11 +3157,11 @@
 			<Money>8000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
 					<Amount>800</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>800</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -3169,11 +3169,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>4</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>988</ResearchProjectId> <!-- Xenobiological Investigations -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3195,7 +3195,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>190</Row>
+		<Row>199</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3228,7 +3228,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>190</Row>
+		<Row>199</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3261,7 +3261,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>190</Row>
+		<Row>199</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3294,7 +3294,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>190</Row>
+		<Row>199</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3327,16 +3327,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>192</Row>
+		<Row>201</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>965</ResearchProjectId> <!-- Hekretos Fever Cure -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3358,16 +3358,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>193</Row>
+		<Row>202</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>966</ResearchProjectId> <!-- Dekara Virus Cure -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3389,16 +3389,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>194</Row>
+		<Row>203</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>967</ResearchProjectId> <!-- Genetic Scrambling Syndrome Cure -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3420,16 +3420,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>195</Row>
+		<Row>204</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>968</ResearchProjectId> <!-- Merturov Plague Cure -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3451,7 +3451,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>187</Row>
+		<Row>196</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3461,7 +3461,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>902</ResearchProjectId> <!-- Genetic Engineering -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3489,11 +3489,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>959</ResearchProjectId> <!-- Plague Creation -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3515,11 +3515,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>956</ResearchProjectId> <!-- Experimental Xaraktor Virus -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3541,11 +3541,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>957</ResearchProjectId> <!-- Improved Xaraktor Virus -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3567,11 +3567,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3596,18 +3596,6 @@
 			<Money>12500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>1250</Amount>
 				</ResourceQuantity>
@@ -3615,16 +3603,28 @@
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
 					<Amount>1250</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1250</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>196</Row>
+		<Row>205</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>946</ResearchProjectId> <!-- Biowarfare -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3669,11 +3669,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>196</Row>
+		<Row>205</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>960</ResearchProjectId> <!-- Plague Curing -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3700,11 +3700,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>196</Row>
+		<Row>205</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>961</ResearchProjectId> <!-- Cure Shakturi Psionic Virus -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3731,11 +3731,11 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>196</Row>
+		<Row>205</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>962</ResearchProjectId> <!-- Cure Enhanced Psionic Virus -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -3762,7 +3762,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>9</Column>
-		<Row>196</Row>
+		<Row>205</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>963</ResearchProjectId> <!-- Cure Advanced Psionic Virus -->
@@ -3790,7 +3790,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>276</Row>
+		<Row>255</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3818,7 +3818,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>277</Row>
+		<Row>256</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3843,10 +3843,13 @@
 		<Name>Shakturi Leuchtfeuer zerstören</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
 		<Size>2400</Size>
+		<InitiationCost>
+			<Money>500</Money>
+		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>0</Column>
-		<Row>278</Row>
+		<Column>1</Column>
+		<Row>256</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3874,7 +3877,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>279</Row>
+		<Row>257</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3902,7 +3905,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>280</Row>
+		<Row>258</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3930,7 +3933,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>281</Row>
+		<Row>259</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3958,7 +3961,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>0</Column>
-		<Row>282</Row>
+		<Row>260</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -3982,50 +3985,42 @@
 		<ResearchProjectId>978</ResearchProjectId>
 		<Name>Wurmloch-Theorie</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1320</Size>
+		<Size>7920</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>12500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>200</Amount>
+					<Amount>1250</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>200</Amount>
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1250</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>200</Amount>
+					<Amount>1250</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1250</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>2</Column>
-		<Row>82</Row>
+		<Column>5</Column>
+		<Row>87</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
 				<Probability>1</Probability>
 			</RaceProbability>
 		</AllowedRaceIds>
-		<PrerequisiteProjects>
-			<ResearchPath>
-				<ResearchProjectId>261</ResearchProjectId> <!-- Stable Warp Fields -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
-				<Priority>0</Priority>
-				<RaceId>20</RaceId> <!-- Shakturi -->
-			</ResearchPath>
-		</PrerequisiteProjects>
 		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
 		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
 		<Components>
@@ -4040,29 +4035,29 @@
 		<ResearchProjectId>979</ResearchProjectId>
 		<Name>Erweiterte Wurmlochantriebe</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>2640</Size>
+		<Size>23760</Size>
 		<InitiationCost>
-			<Money>4500</Money>
+			<Money>18000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>450</Amount>
+					<Amount>1800</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>450</Amount>
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1800</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>450</Amount>
+					<Amount>1800</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1800</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -4072,8 +4067,8 @@
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>3</Column>
-		<Row>82</Row>
+		<Column>6</Column>
+		<Row>87</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -4102,29 +4097,29 @@
 		<ResearchProjectId>980</ResearchProjectId>
 		<Name>Überlegene Wurmlochantriebe</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>7920</Size>
+		<Size>71280</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>24500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>2450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>2450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
+					<Amount>2450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>2450</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -4134,8 +4129,8 @@
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>5</Column>
-		<Row>82</Row>
+		<Column>7</Column>
+		<Row>87</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -4164,29 +4159,29 @@
 		<ResearchProjectId>981</ResearchProjectId>
 		<Name>Vereinheitlichte Wurmloch-Theorie</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>71280</Size>
+		<Size>285120</Size>
 		<InitiationCost>
-			<Money>24500</Money>
+			<Money>32000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>2450</Amount>
+					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>2450</Amount>
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>3200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>2450</Amount>
+					<Amount>3200</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>3200</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -4196,8 +4191,8 @@
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>7</Column>
-		<Row>82</Row>
+		<Column>8</Column>
+		<Row>87</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -4233,7 +4228,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>207</Row>
+		<Row>221</Row>
 		<DisallowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -4243,7 +4238,7 @@
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>879</ResearchProjectId> <!-- Psychic Energy Manipulation -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</PrerequisiteProjects>
@@ -4281,16 +4276,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>207</Row>
+		<Row>221</Row>
 		<ParentProjects>
 			<ResearchPath>
 				<ResearchProjectId>574</ResearchProjectId> <!-- Genetic Rewiring -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>576</ResearchProjectId> <!-- Advanced Research -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</ParentProjects>
@@ -4328,7 +4323,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>207</Row>
+		<Row>221</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>983</ResearchProjectId> <!-- Paranormal Studies -->
@@ -4358,10 +4353,6 @@
 			<Money>2000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>200</Amount>
 				</ResourceQuantity>
@@ -4369,21 +4360,25 @@
 					<ResourceId>79</ResourceId> <!-- Rift Crystal -->
 					<Amount>50</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>200</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<ParentProjects>
 			<ResearchPath>
 				<ResearchProjectId>574</ResearchProjectId> <!-- Genetic Rewiring -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>576</ResearchProjectId> <!-- Advanced Research -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</ParentProjects>
@@ -4409,10 +4404,6 @@
 			<Money>4500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>450</Amount>
 				</ResourceQuantity>
@@ -4420,12 +4411,16 @@
 					<ResourceId>79</ResourceId> <!-- Rift Crystal -->
 					<Amount>112</Amount>
 				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>450</Amount>
+				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>186</Row>
+		<Row>195</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>985</ResearchProjectId> <!-- Genetic Mapping -->
@@ -4455,11 +4450,11 @@
 			<Money>2000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<ResourceId>4</ResourceId> <!-- Argon -->
 					<Amount>200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>4</ResourceId> <!-- Argon -->
+					<ResourceId>2</ResourceId> <!-- Osalia -->
 					<Amount>200</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4471,16 +4466,16 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<ParentProjects>
 			<ResearchPath>
 				<ResearchProjectId>574</ResearchProjectId> <!-- Genetic Rewiring -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>576</ResearchProjectId> <!-- Advanced Research -->
-				<PathAppearanceLikelihood>0.9</PathAppearanceLikelihood>
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
 		</ParentProjects>
@@ -4506,11 +4501,11 @@
 			<Money>4500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<ResourceId>4</ResourceId> <!-- Argon -->
 					<Amount>450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>4</ResourceId> <!-- Argon -->
+					<ResourceId>2</ResourceId> <!-- Osalia -->
 					<Amount>450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4522,7 +4517,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>191</Row>
+		<Row>200</Row>
 		<PrerequisiteProjects>
 			<ResearchPath>
 				<ResearchProjectId>987</ResearchProjectId> <!-- Xenobiological Studies -->
@@ -4552,15 +4547,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4568,7 +4555,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4580,7 +4575,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>33</Row>
+		<Row>35</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>20</RaceId> <!-- Shakturi -->
@@ -4614,7 +4609,11 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4622,11 +4621,7 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4638,10 +4633,15 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>126</Row>
+		<Row>135</Row>
 		<ParentProjects>
 			<ResearchPath>
 				<ResearchProjectId>555</ResearchProjectId> <!-- Mega Capital Ships -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+			</ResearchPath>
+			<ResearchPath>
+				<ResearchProjectId>553</ResearchProjectId> <!-- Mega Carriers -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 			</ResearchPath>
@@ -4665,15 +4665,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4681,7 +4673,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4693,7 +4693,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>8</Row>
+		<Row>9</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>1</RaceId> <!-- Ackdarian -->
@@ -4702,7 +4702,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>614</ResearchProjectId> <!-- Improved Beam Range -->
+				<ResearchProjectId>203</ResearchProjectId> <!-- Beam Superflow -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>1</RaceId> <!-- Ackdarian -->
@@ -4727,15 +4727,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4743,7 +4735,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4755,7 +4755,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>32</Row>
+		<Row>34</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>6</RaceId> <!-- Boskara -->
@@ -4789,15 +4789,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4805,7 +4797,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4817,7 +4817,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>9</Row>
+		<Row>12</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -4826,7 +4826,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>614</ResearchProjectId> <!-- Improved Beam Range -->
+				<ResearchProjectId>203</ResearchProjectId> <!-- Beam Superflow -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -4851,15 +4851,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4867,7 +4859,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4888,7 +4888,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>614</ResearchProjectId> <!-- Improved Beam Range -->
+				<ResearchProjectId>203</ResearchProjectId> <!-- Beam Superflow -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>11</RaceId> <!-- Gizurean -->
@@ -4913,15 +4913,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4929,7 +4921,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -4941,7 +4941,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>50</Row>
+		<Row>53</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>0</RaceId> <!-- Human -->
@@ -4950,7 +4950,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>237</ResearchProjectId> <!-- Improved Projectile Rate of Fire -->
+				<ResearchProjectId>1090</ResearchProjectId> <!-- Superior Synchronized Fire -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>0</RaceId> <!-- Human -->
@@ -4975,15 +4975,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -4991,7 +4983,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -5003,7 +5003,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>51</Row>
+		<Row>56</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>4</RaceId> <!-- Mortalen -->
@@ -5012,7 +5012,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>237</ResearchProjectId> <!-- Improved Projectile Rate of Fire -->
+				<ResearchProjectId>188</ResearchProjectId> <!-- Extreme Projectile Batteries -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>4</RaceId> <!-- Mortalen -->
@@ -5037,15 +5037,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -5053,7 +5045,15 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -5065,7 +5065,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>17</Row>
+		<Row>20</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>2</RaceId> <!-- Teekan -->
@@ -5074,7 +5074,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>166</ResearchProjectId> <!-- Extreme Ion Weapons -->
+				<ResearchProjectId>1064</ResearchProjectId> <!-- Extreme Ion Blasts -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>2</RaceId> <!-- Teekan -->
@@ -5099,11 +5099,11 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
+					<ResourceId>12</ResourceId> <!-- Polymer -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<ResourceId>8</ResourceId> <!-- Steel -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -5115,7 +5115,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>169</Row>
+		<Row>177</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>15</RaceId> <!-- Quameno -->
@@ -5149,15 +5149,7 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -5165,19 +5157,27 @@
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<AdditionalRequirements>
 			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
-			<ResearchBonusAmount>0.5</ResearchBonusAmount>
+			<ResearchBonusAmount>0.7</ResearchBonusAmount>
 		</AdditionalRequirements>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>26</Row>
+		<Row>27</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>3</RaceId> <!-- Haakonish -->
@@ -5211,11 +5211,11 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<ResourceId>2</ResourceId> <!-- Osalia -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
@@ -5231,7 +5231,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>81</Row>
+		<Row>86</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>3</RaceId> <!-- Haakonish -->
@@ -5265,15 +5265,15 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -5285,7 +5285,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>146</Row>
+		<Row>156</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>7</RaceId> <!-- Zenox -->
@@ -5294,7 +5294,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>595</ResearchProjectId> <!-- Superior Arrays -->
+				<ResearchProjectId>1123</ResearchProjectId> <!-- Ultimate Crystal Sensors -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>7</RaceId> <!-- Zenox -->
@@ -5319,19 +5319,19 @@
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>5000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
 					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
@@ -5343,7 +5343,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>142</Row>
+		<Row>151</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>7</RaceId> <!-- Zenox -->
@@ -5378,7 +5378,7 @@
 			<Resources>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>6000</Amount>
+					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -5398,7 +5398,7 @@
 		</AllowedRaceIds>
 		<ParentProjects>
 			<ResearchPath>
-				<ResearchProjectId>161</ResearchProjectId> <!-- Superior Wave Weapons -->
+				<ResearchProjectId>1047</ResearchProjectId> <!-- Ultimate Wave Weapons -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>8</RaceId> <!-- Wekkarus -->
@@ -5418,29 +5418,29 @@
 		<ResearchProjectId>1021</ResearchProjectId>
 		<Name>Super-Abbruchwaffen</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>432000</Size>
+		<Size>380160</Size>
 		<InitiationCost>
 			<Money>50000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>6</ResourceId> <!-- Tyderios -->
-					<Amount>3000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>10</ResourceId> <!-- Aculon -->
-					<Amount>3000</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
-					<Amount>2000</Amount>
+					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>2000</Amount>
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>2000</Amount>
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>5000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -5451,7 +5451,7 @@
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>47</Row>
+		<Row>50</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>9</RaceId> <!-- Atuuk -->
@@ -5475,5 +5475,294 @@
 			</Component>
 		</Components>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1070</ResearchProjectId>
+		<Name>Erweiterte Reichweite von „Inferno“</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>47520</Size>
+		<InitiationCost>
+			<Money>40500</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>34</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>208</ResearchProjectId> <!-- Extreme Plasma Charge -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>393</ComponentId> <!-- Inferno Torpedo [Ftr] -->
+				<Values>
+					<ComponentStats>
+						<WeaponDamageFalloffRatio>-0.05</WeaponDamageFalloffRatio>
+						<WeaponInterceptRange>0.05</WeaponInterceptRange>
+						<WeaponRange>0.05</WeaponRange>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>394</ComponentId> <!-- Inferno Torpedo [S] -->
+				<Values>
+					<ComponentStats>
+						<WeaponDamageFalloffRatio>-0.05</WeaponDamageFalloffRatio>
+						<WeaponInterceptRange>0.05</WeaponInterceptRange>
+						<WeaponRange>0.05</WeaponRange>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>395</ComponentId> <!-- Inferno Torpedo [M] -->
+				<Values>
+					<ComponentStats>
+						<WeaponDamageFalloffRatio>-0.05</WeaponDamageFalloffRatio>
+						<WeaponInterceptRange>0.05</WeaponInterceptRange>
+						<WeaponRange>0.05</WeaponRange>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>396</ComponentId> <!-- Inferno Torpedo [L] -->
+				<Values>
+					<ComponentStats>
+						<WeaponDamageFalloffRatio>-0.05</WeaponDamageFalloffRatio>
+						<WeaponRange>0.05</WeaponRange>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1072</ResearchProjectId>
+		<Name>Verbesserter Inferno-Schaden</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>47520</Size>
+		<InitiationCost>
+			<Money>40500</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>35</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>208</ResearchProjectId> <!-- Extreme Plasma Charge -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>393</ComponentId> <!-- Inferno Torpedo [Ftr] -->
+				<Values>
+					<ComponentStats>
+						<WeaponInterceptDamageDirectFire>0.05</WeaponInterceptDamageDirectFire>
+						<WeaponInterceptDamageFighter>0.05</WeaponInterceptDamageFighter>
+						<WeaponInterceptDamageSeeking>0.05</WeaponInterceptDamageSeeking>
+						<WeaponRawDamage>0.05</WeaponRawDamage>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>394</ComponentId> <!-- Inferno Torpedo [S] -->
+				<Values>
+					<ComponentStats>
+						<WeaponInterceptDamageDirectFire>0.05</WeaponInterceptDamageDirectFire>
+						<WeaponInterceptDamageFighter>0.05</WeaponInterceptDamageFighter>
+						<WeaponInterceptDamageSeeking>0.05</WeaponInterceptDamageSeeking>
+						<WeaponRawDamage>0.05</WeaponRawDamage>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>395</ComponentId> <!-- Inferno Torpedo [M] -->
+				<Values>
+					<ComponentStats>
+						<WeaponInterceptDamageDirectFire>0.05</WeaponInterceptDamageDirectFire>
+						<WeaponInterceptDamageFighter>0.05</WeaponInterceptDamageFighter>
+						<WeaponInterceptDamageSeeking>0.05</WeaponInterceptDamageSeeking>
+						<WeaponRawDamage>0.05</WeaponRawDamage>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>396</ComponentId> <!-- Inferno Torpedo [L] -->
+				<Values>
+					<ComponentStats>
+						<WeaponRawDamage>0.05</WeaponRawDamage>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1073</ResearchProjectId>
+		<Name>Reduzierte Energiekosten für „Inferno“</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>47520</Size>
+		<InitiationCost>
+			<Money>40500</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>4050</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>36</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>208</ResearchProjectId> <!-- Extreme Plasma Charge -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>20</RaceId> <!-- Shakturi -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>393</ComponentId> <!-- Inferno Torpedo [Ftr] -->
+				<Values>
+					<ComponentStats>
+						<WeaponEnergyPerShot>-0.05</WeaponEnergyPerShot>
+						<WeaponInterceptEnergyPerShot>-0.05</WeaponInterceptEnergyPerShot>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>394</ComponentId> <!-- Inferno Torpedo [S] -->
+				<Values>
+					<ComponentStats>
+						<WeaponEnergyPerShot>-0.05</WeaponEnergyPerShot>
+						<WeaponInterceptEnergyPerShot>-0.05</WeaponInterceptEnergyPerShot>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>395</ComponentId> <!-- Inferno Torpedo [M] -->
+				<Values>
+					<ComponentStats>
+						<WeaponEnergyPerShot>-0.05</WeaponEnergyPerShot>
+						<WeaponInterceptEnergyPerShot>-0.05</WeaponInterceptEnergyPerShot>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+			<ComponentValues>
+				<ComponentId>396</ComponentId> <!-- Inferno Torpedo [L] -->
+				<Values>
+					<ComponentStats>
+						<WeaponEnergyPerShot>-0.05</WeaponEnergyPerShot>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
 	</ResearchProjectDefinition>
 </ArrayOfResearchProjectDefinition>

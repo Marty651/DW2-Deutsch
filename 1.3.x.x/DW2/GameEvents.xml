@@ -14011,6 +14011,7 @@ Die Artefakte, die wir in den Ruinen gefunden haben, könnten dabei helfen.  Es 
 				<Type>BuildFacility</Type>
 				<ActionLocationHint>HomeSystem</ActionLocationHint>
 				<Id1>-1</Id1> <!-- Facility Id (-1=Ruins) -->
+				<Id2>-1</Id2> <!-- Colonisable Race Id (-1=Any) -->
 				<Value1>1</Value1> <!-- Construction Level (0 to 1) -->
 				<Value2>5</Value2> <!-- Discovery Level -->
 				<GeneratedItemName>Ancient Haakonish Exploration Ship Hull</GeneratedItemName>
@@ -19128,6 +19129,10 @@ In den Ruinen entdeckten wir auch ein altes Gedicht mit dem Titel 'Das Epos des 
 				<Value1>5</Value1> <!-- Tech Level of new Pirate Faction -->
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
 			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Non Zenox)</GeneratedItemName>
+			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>
 	<GameEvent>
@@ -19169,6 +19174,10 @@ In den Ruinen entdeckten wir auch ein altes Gedicht mit dem Titel 'Das Epos des 
 				<Id2>-1</Id2> <!-- Race Id of new Pirate Faction -->
 				<Value1>5</Value1> <!-- Tech Level of new Pirate Faction -->
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
+			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Zenox)</GeneratedItemName>
 			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>
@@ -19697,6 +19706,7 @@ Aktivieren wir den Hauptcomputer?</Description>
 		<TriggerRaceIds>
 			<short>4</short> <!-- Mortalen -->
 		</TriggerRaceIds>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -19833,6 +19843,7 @@ Aktivieren wir den Hauptcomputer?</Description>
 		<NonTriggerRaceIds>
 			<short>4</short> <!-- Mortalen -->
 		</NonTriggerRaceIds>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -19907,6 +19918,7 @@ Dieses Schiff kann nicht kontrolliert werden. Wir wissen nicht, welche Welten es
 	<GameEvent>
 		<Name>Planet Destroyer Destroy</Name>
 		<TriggerType>Destroy</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -19939,6 +19951,7 @@ Wir können nun daran arbeiten, die Forschungsprojekte 'Superstrahlen' und 'Plan
 	<GameEvent>
 		<Name>Planet Destroyer Capture</Name>
 		<TriggerType>Acquire</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>
@@ -19971,6 +19984,7 @@ Wir können nun daran arbeiten, die Forschungsprojekte 'Superstrahlen' und 'Plan
 	<GameEvent>
 		<Name>Planet Destroyer Ruins Investigate</Name>
 		<TriggerType>Investigate</TriggerType>
+		<ConditionEvaluation>EvaluateUntilTriggered</ConditionEvaluation>
 		<Conditions>
 			<GameEventCondition>
 				<Type>EmpireIsNotPirate</Type>

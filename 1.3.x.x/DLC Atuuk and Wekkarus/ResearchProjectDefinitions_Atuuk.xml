@@ -4,14 +4,14 @@
 		<ResearchProjectId>535</ResearchProjectId>
 		<Name>Alte Freunde entdeckt</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>380160</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>50000</Money>
+			<Money>10000</Money>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>10</Column>
-		<Row>283</Row>
+		<Row>254</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>9</RaceId> <!-- Atuuk -->
@@ -42,20 +42,20 @@
 		<ResearchProjectId>923</ResearchProjectId>
 		<Name>Großartige-Dinge-Ausstellung</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1760</Size>
+		<Size>1920</Size>
 		<InitiationCost>
-			<Money>4500</Money>
+			<Money>3000</Money>
 			<Resources>
 				<ResourceQuantity>
 					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>450</Amount>
+					<Amount>300</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>202</Row>
+		<Row>211</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>9</RaceId> <!-- Atuuk -->
@@ -64,20 +64,26 @@
 		</AllowedRaceIds>
 		<PrerequisiteProjects>
 			<ResearchPath>
-				<ResearchProjectId>451</ResearchProjectId> <!-- Structured Research -->
+				<ResearchProjectId>924</ResearchProjectId> <!-- Welcoming New Friends -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>9</RaceId> <!-- Atuuk -->
 			</ResearchPath>
 			<ResearchPath>
-				<ResearchProjectId>444</ResearchProjectId> <!-- Large Cargo Storage -->
+				<ResearchProjectId>425</ResearchProjectId> <!-- Planetary Governance -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>9</RaceId> <!-- Atuuk -->
+			</ResearchPath>
+			<ResearchPath>
+				<ResearchProjectId>451</ResearchProjectId> <!-- Structured Research -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>9</RaceId> <!-- Atuuk -->
 			</ResearchPath>
 		</PrerequisiteProjects>
 		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
-		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>3</PrerequisiteProjectsMinimumPathCount>
 		<PlanetaryFacilityIds>
 			<short>129</short> <!-- Collection of Great Things -->
 		</PlanetaryFacilityIds>
@@ -87,20 +93,20 @@
 		<ResearchProjectId>924</ResearchProjectId>
 		<Name>Neue Freunde willkommen heißen</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>880</Size>
+		<Size>960</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>1500</Money>
 			<Resources>
 				<ResourceQuantity>
 					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>202</Row>
+		<Row>211</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>9</RaceId> <!-- Atuuk -->

@@ -11,16 +11,12 @@
 		<IsFighterOnly>false</IsFighterOnly>
 		<ResourcesRequired>
 			<ResourceQuantity>
-				<ResourceId>9</ResourceId> <!-- Mebnar -->
-				<Amount>8</Amount>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>6</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>13</ResourceId> <!-- Carbonite -->
-				<Amount>4</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>4</Amount>
+				<Amount>3</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Values>
@@ -31,10 +27,10 @@
 				<IonDamageDefense>1</IonDamageDefense>
 			</ComponentStats>
 			<ComponentStats>
-				<ArmorBlastRating>95</ArmorBlastRating>
+				<ArmorBlastRating>96</ArmorBlastRating>
 				<ArmorReactiveRating>4</ArmorReactiveRating>
 				<CrewRequirement>1</CrewRequirement>
-				<IonDamageDefense>1</IonDamageDefense>
+				<IonDamageDefense>2</IonDamageDefense>
 			</ComponentStats>
 		</Values>
 		<Name>Hex-Rüstung</Name>
@@ -69,10 +65,10 @@
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ArmorBlastRating>114</ArmorBlastRating>
+				<ArmorBlastRating>115</ArmorBlastRating>
 				<ArmorReactiveRating>6</ArmorReactiveRating>
 				<CrewRequirement>1</CrewRequirement>
-				<IonDamageDefense>2</IonDamageDefense>
+				<IonDamageDefense>4</IonDamageDefense>
 			</ComponentStats>
 		</Values>
 		<Name>Reaktive Hex-Rüstung</Name>
@@ -90,27 +86,23 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>18</Amount>
+				<Amount>20</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>13</ResourceId> <!-- Carbonite -->
-				<Amount>18</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>9</Amount>
+				<Amount>20</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>9</Amount>
+				<Amount>20</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Values>
 			<ComponentStats>
-				<ArmorBlastRating>137</ArmorBlastRating>
-				<ArmorReactiveRating>8</ArmorReactiveRating>
+				<ArmorBlastRating>152</ArmorBlastRating>
+				<ArmorReactiveRating>9</ArmorReactiveRating>
 				<CrewRequirement>1</CrewRequirement>
-				<IonDamageDefense>3</IonDamageDefense>
+				<IonDamageDefense>6</IonDamageDefense>
 			</ComponentStats>
 		</Values>
 		<Name>Dichte Hex-Rüstung</Name>
@@ -127,15 +119,11 @@
 		<IsFighterOnly>true</IsFighterOnly>
 		<ResourcesRequired>
 			<ResourceQuantity>
-				<ResourceId>9</ResourceId> <!-- Mebnar -->
-				<Amount>4</Amount>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>3</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>13</ResourceId> <!-- Carbonite -->
-				<Amount>2</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>8</ResourceId> <!-- Steel -->
 				<Amount>2</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
@@ -187,9 +175,9 @@
 				<IonDamageDefense>2</IonDamageDefense>
 			</ComponentStats>
 			<ComponentStats>
-				<ArmorBlastRating>27</ArmorBlastRating>
+				<ArmorBlastRating>30</ArmorBlastRating>
 				<ArmorReactiveRating>1</ArmorReactiveRating>
-				<IonDamageDefense>2</IonDamageDefense>
+				<IonDamageDefense>3</IonDamageDefense>
 			</ComponentStats>
 		</Values>
 		<Name>Reaktive Hex-Rüstung [Jäger]</Name>
@@ -225,28 +213,28 @@
 				<TargetingBonusPerFleetShip>0.01</TargetingBonusPerFleetShip>
 			</ComponentStats>
 			<ComponentStats>
-				<ComponentIonDefense>1</ComponentIonDefense>
+				<ComponentIonDefense>2</ComponentIonDefense>
 				<CrewRequirement>5</CrewRequirement>
 				<ScannerLongRange>50000</ScannerLongRange>
-				<ScannerLongRangePower>25</ScannerLongRangePower>
+				<ScannerLongRangePower>30</ScannerLongRangePower>
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<TargetingBonus>0.2</TargetingBonus>
 				<TargetingBonusPerFleetShip>0.01</TargetingBonusPerFleetShip>
 			</ComponentStats>
 			<ComponentStats>
-				<ComponentIonDefense>1</ComponentIonDefense>
+				<ComponentIonDefense>3</ComponentIonDefense>
 				<CrewRequirement>5</CrewRequirement>
 				<ScannerLongRange>50000</ScannerLongRange>
-				<ScannerLongRangePower>25</ScannerLongRangePower>
+				<ScannerLongRangePower>40</ScannerLongRangePower>
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<TargetingBonus>0.3</TargetingBonus>
 				<TargetingBonusPerFleetShip>0.01</TargetingBonusPerFleetShip>
 			</ComponentStats>
 			<ComponentStats>
-				<ComponentIonDefense>2</ComponentIonDefense>
+				<ComponentIonDefense>5</ComponentIonDefense>
 				<CrewRequirement>5</CrewRequirement>
 				<ScannerLongRange>50000</ScannerLongRange>
-				<ScannerLongRangePower>30</ScannerLongRangePower>
+				<ScannerLongRangePower>50</ScannerLongRangePower>
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 				<TargetingBonus>0.35</TargetingBonus>
 				<TargetingBonusPerFleetShip>0.01</TargetingBonusPerFleetShip>
@@ -282,17 +270,25 @@
 			<ComponentStats>
 				<ComponentIonDefense>10</ComponentIonDefense>
 				<CrewRequirement>30</CrewRequirement>
-				<FighterBayBuildRate>0.38</FighterBayBuildRate>
-				<FighterBayCapacity>8</FighterBayCapacity>
-				<FighterBayRepairRate>0.75</FighterBayRepairRate>
+				<FighterBayBuildRate>0.75</FighterBayBuildRate>
+				<FighterBayCapacity>6</FighterBayCapacity>
+				<FighterBayRepairRate>1.5</FighterBayRepairRate>
 				<StaticEnergyUsed>10</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>20</ComponentIonDefense>
 				<CrewRequirement>30</CrewRequirement>
-				<FighterBayBuildRate>0.75</FighterBayBuildRate>
-				<FighterBayCapacity>12</FighterBayCapacity>
-				<FighterBayRepairRate>1.5</FighterBayRepairRate>
+				<FighterBayBuildRate>1.5</FighterBayBuildRate>
+				<FighterBayCapacity>8</FighterBayCapacity>
+				<FighterBayRepairRate>3</FighterBayRepairRate>
+				<StaticEnergyUsed>10</StaticEnergyUsed>
+			</ComponentStats>
+			<ComponentStats>
+				<ComponentIonDefense>25</ComponentIonDefense>
+				<CrewRequirement>30</CrewRequirement>
+				<FighterBayBuildRate>2.25</FighterBayBuildRate>
+				<FighterBayCapacity>10</FighterBayCapacity>
+				<FighterBayRepairRate>4.5</FighterBayRepairRate>
 				<StaticEnergyUsed>10</StaticEnergyUsed>
 			</ComponentStats>
 		</Values>
@@ -322,17 +318,25 @@
 			<ComponentStats>
 				<ComponentIonDefense>5</ComponentIonDefense>
 				<CrewRequirement>15</CrewRequirement>
-				<FighterBayBuildRate>0.18</FighterBayBuildRate>
-				<FighterBayCapacity>4</FighterBayCapacity>
-				<FighterBayRepairRate>0.38</FighterBayRepairRate>
+				<FighterBayBuildRate>0.375</FighterBayBuildRate>
+				<FighterBayCapacity>2</FighterBayCapacity>
+				<FighterBayRepairRate>0.75</FighterBayRepairRate>
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>10</ComponentIonDefense>
 				<CrewRequirement>15</CrewRequirement>
-				<FighterBayBuildRate>0.38</FighterBayBuildRate>
-				<FighterBayCapacity>6</FighterBayCapacity>
-				<FighterBayRepairRate>0.75</FighterBayRepairRate>
+				<FighterBayBuildRate>0.75</FighterBayBuildRate>
+				<FighterBayCapacity>4</FighterBayCapacity>
+				<FighterBayRepairRate>1.5</FighterBayRepairRate>
+				<StaticEnergyUsed>5</StaticEnergyUsed>
+			</ComponentStats>
+			<ComponentStats>
+				<ComponentIonDefense>15</ComponentIonDefense>
+				<CrewRequirement>15</CrewRequirement>
+				<FighterBayBuildRate>1</FighterBayBuildRate>
+				<FighterBayCapacity>5</FighterBayCapacity>
+				<FighterBayRepairRate>2.25</FighterBayRepairRate>
 				<StaticEnergyUsed>5</StaticEnergyUsed>
 			</ComponentStats>
 		</Values>
@@ -366,17 +370,25 @@
 			<ComponentStats>
 				<ComponentIonDefense>20</ComponentIonDefense>
 				<CrewRequirement>60</CrewRequirement>
-				<FighterBayBuildRate>0.75</FighterBayBuildRate>
-				<FighterBayCapacity>16</FighterBayCapacity>
-				<FighterBayRepairRate>1.5</FighterBayRepairRate>
+				<FighterBayBuildRate>1.5</FighterBayBuildRate>
+				<FighterBayCapacity>12</FighterBayCapacity>
+				<FighterBayRepairRate>3</FighterBayRepairRate>
 				<StaticEnergyUsed>20</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>40</ComponentIonDefense>
 				<CrewRequirement>60</CrewRequirement>
-				<FighterBayBuildRate>1.5</FighterBayBuildRate>
-				<FighterBayCapacity>24</FighterBayCapacity>
-				<FighterBayRepairRate>3</FighterBayRepairRate>
+				<FighterBayBuildRate>3</FighterBayBuildRate>
+				<FighterBayCapacity>14</FighterBayCapacity>
+				<FighterBayRepairRate>6</FighterBayRepairRate>
+				<StaticEnergyUsed>20</StaticEnergyUsed>
+			</ComponentStats>
+			<ComponentStats>
+				<ComponentIonDefense>50</ComponentIonDefense>
+				<CrewRequirement>60</CrewRequirement>
+				<FighterBayBuildRate>4.5</FighterBayBuildRate>
+				<FighterBayCapacity>16</FighterBayCapacity>
+				<FighterBayRepairRate>9</FighterBayRepairRate>
 				<StaticEnergyUsed>20</StaticEnergyUsed>
 			</ComponentStats>
 		</Values>

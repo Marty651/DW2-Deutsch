@@ -1,6 +1,962 @@
 <?xml version="1.0"?>
 <ArrayOfShipHull xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 	<ShipHull>
+		<ShipHullId>453</ShipHullId> <!-- Wave Bomber v2 -->
+		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
+		<Role>FighterBomber</Role>
+		<Level>6</Level>
+		<DesignTemplateId>-1</DesignTemplateId>
+		<Size>26</Size>
+		<MaximumSize>90</MaximumSize>
+		<DisplaySize>19</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Bomber</ModelName>
+		<BaseCost>75</BaseCost>
+		<ArmorReactiveRating>2</ArmorReactiveRating>
+		<IonDefense>2</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.2</CountermeasuresBonus>
+		<TargetingBonus>0.4</TargetingBonus>
+		<Stealth>0</Stealth>
+		<DamageReduction>0</DamageReduction>
+		<TurnRollRate>0.55</TurnRollRate>
+		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
+		<Bonuses>
+			<Bonus>
+				<Type>ShipManeuvering</Type>
+				<Amount>0.2</Amount>
+				<AppliesTo>Item</AppliesTo>
+			</Bonus>
+		</Bonuses>
+		<ModelSize>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</ModelSize>
+		<ComponentBays>
+			<ComponentBay>
+				<ComponentBayId>0</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon0</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>1</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>5</MaximumComponentSize>
+				<MeshName>#weapon1</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>2</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine0</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>3</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine1</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>4</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine2</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>6</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>7</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>8</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+		</ComponentBays>
+		<ResourcesRequired>
+			<ResourceQuantity>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>31</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>12</ResourceId> <!-- Polymer -->
+				<Amount>16</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>10</ResourceId> <!-- Aculon -->
+				<Amount>16</Amount>
+			</ResourceQuantity>
+		</ResourcesRequired>
+		<Name>Wellenbomber v2</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Bomber</ImageFilename>
+	</ShipHull>
+	<ShipHull>
+		<ShipHullId>455</ShipHullId> <!-- Wave Bomber v3 -->
+		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
+		<Role>FighterBomber</Role>
+		<Level>9</Level>
+		<DesignTemplateId>-1</DesignTemplateId>
+		<Size>28</Size>
+		<MaximumSize>102</MaximumSize>
+		<DisplaySize>22</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Bomber</ModelName>
+		<BaseCost>150</BaseCost>
+		<ArmorReactiveRating>3</ArmorReactiveRating>
+		<IonDefense>4</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.3</CountermeasuresBonus>
+		<TargetingBonus>0.55</TargetingBonus>
+		<Stealth>0</Stealth>
+		<DamageReduction>0</DamageReduction>
+		<TurnRollRate>0.55</TurnRollRate>
+		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
+		<Bonuses>
+			<Bonus>
+				<Type>ShipManeuvering</Type>
+				<Amount>0.25</Amount>
+				<AppliesTo>Item</AppliesTo>
+			</Bonus>
+		</Bonuses>
+		<ModelSize>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</ModelSize>
+		<ComponentBays>
+			<ComponentBay>
+				<ComponentBayId>0</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon0</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>1</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon1</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>2</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine0</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>3</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine1</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>4</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine2</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>6</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>7</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>8</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>10</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+		</ComponentBays>
+		<ResourcesRequired>
+			<ResourceQuantity>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>22</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>12</ResourceId> <!-- Polymer -->
+				<Amount>22</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>10</ResourceId> <!-- Aculon -->
+				<Amount>45</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>78</ResourceId> <!-- Hexodorium -->
+				<Amount>45</Amount>
+			</ResourceQuantity>
+		</ResourcesRequired>
+		<Name>Wellenbomber v3</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Bomber</ImageFilename>
+	</ShipHull>
+	<ShipHull>
+		<ShipHullId>482</ShipHullId> <!-- Wave Bomber v4 -->
+		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
+		<Role>FighterBomber</Role>
+		<Level>13</Level>
+		<DesignTemplateId>-1</DesignTemplateId>
+		<Size>32</Size>
+		<MaximumSize>110</MaximumSize>
+		<DisplaySize>23</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Bomber</ModelName>
+		<BaseCost>200</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
+		<IonDefense>4</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.4</CountermeasuresBonus>
+		<TargetingBonus>0.7</TargetingBonus>
+		<Stealth>0</Stealth>
+		<DamageReduction>0</DamageReduction>
+		<TurnRollRate>0.55</TurnRollRate>
+		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
+		<Bonuses>
+			<Bonus>
+				<Type>ShipManeuvering</Type>
+				<Amount>0.3</Amount>
+				<AppliesTo>Item</AppliesTo>
+			</Bonus>
+		</Bonuses>
+		<ModelSize>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</ModelSize>
+		<ComponentBays>
+			<ComponentBay>
+				<ComponentBayId>0</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon0</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>1</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon1</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>2</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine0</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>3</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine1</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>4</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine2</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>6</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>7</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>8</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>10</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>11</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+		</ComponentBays>
+		<ResourcesRequired>
+			<ResourceQuantity>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>29</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>12</ResourceId> <!-- Polymer -->
+				<Amount>29</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>10</ResourceId> <!-- Aculon -->
+				<Amount>58</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>78</ResourceId> <!-- Hexodorium -->
+				<Amount>58</Amount>
+			</ResourceQuantity>
+		</ResourcesRequired>
+		<Name>Wellenbomber v4</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Bomber</ImageFilename>
+	</ShipHull>
+	<ShipHull>
+		<ShipHullId>484</ShipHullId> <!-- ZimZip Attack Shuttle v4 -->
+		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
+		<Role>FighterBomber</Role>
+		<Level>12</Level>
+		<DesignTemplateId>-1</DesignTemplateId>
+		<Size>32</Size>
+		<MaximumSize>110</MaximumSize>
+		<DisplaySize>23</DisplaySize>
+		<ModelName>Ships/Teekan/Drone_Fighter</ModelName>
+		<BaseCost>200</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
+		<IonDefense>4</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.5</CountermeasuresBonus>
+		<TargetingBonus>0.65</TargetingBonus>
+		<Stealth>0</Stealth>
+		<DamageReduction>0</DamageReduction>
+		<TurnRollRate>0.55</TurnRollRate>
+		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
+		<Bonuses>
+			<Bonus>
+				<Type>ShipManeuvering</Type>
+				<Amount>0.25</Amount>
+				<AppliesTo>Item</AppliesTo>
+			</Bonus>
+		</Bonuses>
+		<ModelSize>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</ModelSize>
+		<ComponentBays>
+			<ComponentBay>
+				<ComponentBayId>0</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon0</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>1</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#weapon1</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>2</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine0</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>3</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine1</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>4</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine2</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>6</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>7</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>8</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>10</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>11</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+		</ComponentBays>
+		<ResourcesRequired>
+			<ResourceQuantity>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>29</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>12</ResourceId> <!-- Polymer -->
+				<Amount>29</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>10</ResourceId> <!-- Aculon -->
+				<Amount>58</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>78</ResourceId> <!-- Hexodorium -->
+				<Amount>58</Amount>
+			</ResourceQuantity>
+		</ResourcesRequired>
+		<Name>ZimZip Angriffs-Shuttle v4</Name>
+		<ImageFilename>Ships/Teekan/Images/Teekan Drone_Fighter</ImageFilename>
+	</ShipHull>
+	<ShipHull>
 		<ShipHullId>1398</ShipHullId> <!-- Sector Space Port -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>SpaceportLarge</Role>
@@ -10,7 +966,7 @@
 		<MaximumSize>3050</MaximumSize>
 		<DisplaySize>3200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>2900</BaseCost>
+		<BaseCost>7500</BaseCost>
 		<ArmorReactiveRating>9</ArmorReactiveRating>
 		<IonDefense>7</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -2577,7 +3533,7 @@
 		<MaximumSize>750</MaximumSize>
 		<DisplaySize>2200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>2625</BaseCost>
+		<BaseCost>1875</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -7546,7 +8502,7 @@
 		<MaximumSize>440</MaximumSize>
 		<DisplaySize>217</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Escort_02/escort_02</ModelName>
-		<BaseCost>563</BaseCost>
+		<BaseCost>551</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -8136,7 +9092,7 @@
 		<MaximumSize>475</MaximumSize>
 		<DisplaySize>250</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Frigate_04/frigate_04</ModelName>
-		<BaseCost>938</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>6</EngineLimit>
@@ -8172,7 +9128,7 @@
 				<Type>Weapon</Type>
 				<MaximumComponentSize>120</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
-				<RotationHalfArcRange>1.571</RotationHalfArcRange>
+				<RotationHalfArcRange>1.963</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
@@ -8223,7 +9179,7 @@
 				<Type>Weapon</Type>
 				<MaximumComponentSize>39</MaximumComponentSize>
 				<MeshName>#weapon3</MeshName>
-				<RotationHalfArcRange>1.963</RotationHalfArcRange>
+				<RotationHalfArcRange>1.571</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
@@ -9655,7 +10611,7 @@
 		<MaximumSize>1125</MaximumSize>
 		<DisplaySize>2358</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>2888</BaseCost>
+		<BaseCost>1969</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -11718,7 +12674,7 @@
 		<MaximumSize>475</MaximumSize>
 		<DisplaySize>175</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Mining_Ship_01/mining_ship_01</ModelName>
-		<BaseCost>431</BaseCost>
+		<BaseCost>394</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -13472,7 +14428,7 @@
 		<MaximumSize>475</MaximumSize>
 		<DisplaySize>175</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Fuel_Tanker/fuel_tanker</ModelName>
-		<BaseCost>431</BaseCost>
+		<BaseCost>375</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -14016,7 +14972,7 @@
 		<MaximumSize>1075</MaximumSize>
 		<DisplaySize>1308</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Mining_Station_02/Mining_Station_02</ModelName>
-		<BaseCost>1688</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -14756,7 +15712,7 @@
 		<MaximumSize>1000</MaximumSize>
 		<DisplaySize>1292</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Monitoring_Station_02/Monitoring_Station_02</ModelName>
-		<BaseCost>1688</BaseCost>
+		<BaseCost>1575</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -15472,7 +16428,7 @@
 		<MaximumSize>515</MaximumSize>
 		<DisplaySize>275</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Frigate_04/frigate_04</ModelName>
-		<BaseCost>975</BaseCost>
+		<BaseCost>788</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>6</EngineLimit>
@@ -15508,7 +16464,7 @@
 				<Type>Weapon</Type>
 				<MaximumComponentSize>120</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
-				<RotationHalfArcRange>1.571</RotationHalfArcRange>
+				<RotationHalfArcRange>1.963</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
@@ -15559,7 +16515,7 @@
 				<Type>Weapon</Type>
 				<MaximumComponentSize>39</MaximumComponentSize>
 				<MeshName>#weapon3</MeshName>
-				<RotationHalfArcRange>1.963</RotationHalfArcRange>
+				<RotationHalfArcRange>1.571</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
@@ -16214,7 +17170,7 @@
 		<MaximumSize>625</MaximumSize>
 		<DisplaySize>325</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Destroyer_01/Destroyer_01</ModelName>
-		<BaseCost>1875</BaseCost>
+		<BaseCost>1125</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>8</EngineLimit>
@@ -17204,7 +18160,7 @@
 		<MaximumSize>625</MaximumSize>
 		<DisplaySize>425</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Troop_Transport_01/troop_transport_01</ModelName>
-		<BaseCost>1125</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -18055,7 +19011,7 @@
 		<MaximumSize>1375</MaximumSize>
 		<DisplaySize>2392</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>3150</BaseCost>
+		<BaseCost>2063</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -19543,7 +20499,7 @@
 		<MaximumSize>625</MaximumSize>
 		<DisplaySize>200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Fuel_Tanker/fuel_tanker</ModelName>
-		<BaseCost>488</BaseCost>
+		<BaseCost>375</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -20899,7 +21855,7 @@
 		<MaximumSize>675</MaximumSize>
 		<DisplaySize>317</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Construction_02/Construction_02</ModelName>
-		<BaseCost>750</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -21643,7 +22599,7 @@
 		<MaximumSize>625</MaximumSize>
 		<DisplaySize>228</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Exploration/exploration_ship</ModelName>
-		<BaseCost>750</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -23494,7 +24450,7 @@
 		<MaximumSize>625</MaximumSize>
 		<DisplaySize>192</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Passenger/passenger</ModelName>
-		<BaseCost>656</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -24221,7 +25177,7 @@
 		<MaximumSize>700</MaximumSize>
 		<DisplaySize>340</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Destroyer_01/Destroyer_01</ModelName>
-		<BaseCost>2063</BaseCost>
+		<BaseCost>1181</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>8</EngineLimit>
@@ -25211,7 +26167,7 @@
 		<MaximumSize>3050</MaximumSize>
 		<DisplaySize>3200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>4500</BaseCost>
+		<BaseCost>3750</BaseCost>
 		<ArmorReactiveRating>5</ArmorReactiveRating>
 		<IonDefense>3</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -28149,7 +29105,7 @@
 		<MaximumSize>700</MaximumSize>
 		<DisplaySize>600</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Colony/colony_ship</ModelName>
-		<BaseCost>1875</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>4</EngineLimit>
@@ -28928,7 +29884,7 @@
 		<MaximumSize>700</MaximumSize>
 		<DisplaySize>200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Fuel_Tanker/fuel_tanker</ModelName>
-		<BaseCost>488</BaseCost>
+		<BaseCost>375</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -30274,7 +31230,7 @@
 		<MaximumSize>700</MaximumSize>
 		<DisplaySize>208</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Passenger/passenger</ModelName>
-		<BaseCost>750</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -31033,7 +31989,7 @@
 		<MaximumSize>775</MaximumSize>
 		<DisplaySize>410</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Cruiser_02/cruiser_02</ModelName>
-		<BaseCost>3750</BaseCost>
+		<BaseCost>3000</BaseCost>
 		<ArmorReactiveRating>5</ArmorReactiveRating>
 		<IonDefense>3</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -32268,15 +33224,15 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>350</Amount>
+				<Amount>300</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>175</Amount>
+				<Amount>150</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>175</Amount>
+				<Amount>150</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schneller Kreuzer</Name>
@@ -32292,7 +33248,7 @@
 		<MaximumSize>765</MaximumSize>
 		<DisplaySize>425</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Troop_Transport_01/troop_transport_01</ModelName>
-		<BaseCost>1875</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>5</ArmorReactiveRating>
 		<IonDefense>3</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -33192,7 +34148,7 @@
 		<MaximumSize>3050</MaximumSize>
 		<DisplaySize>3200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>5250</BaseCost>
+		<BaseCost>3938</BaseCost>
 		<ArmorReactiveRating>6</ArmorReactiveRating>
 		<IonDefense>4</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -34951,7 +35907,7 @@
 		<MaximumSize>1700</MaximumSize>
 		<DisplaySize>2583</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Defense_Base_01/defensive_base_01</ModelName>
-		<BaseCost>1875</BaseCost>
+		<BaseCost>1575</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -37026,7 +37982,7 @@
 		<MaximumSize>785</MaximumSize>
 		<DisplaySize>342</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Construction_03/Construction_03</ModelName>
-		<BaseCost>938</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -37820,7 +38776,7 @@
 		<MaximumSize>735</MaximumSize>
 		<DisplaySize>253</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Exploration/exploration_ship</ModelName>
-		<BaseCost>938</BaseCost>
+		<BaseCost>563</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -38480,7 +39436,7 @@
 		<MaximumSize>735</MaximumSize>
 		<DisplaySize>700</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Colony/colony_ship</ModelName>
-		<BaseCost>2250</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>0</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -39291,7 +40247,7 @@
 		<MaximumSize>1250</MaximumSize>
 		<DisplaySize>625</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Battleship_02/Battleship_02</ModelName>
-		<BaseCost>7500</BaseCost>
+		<BaseCost>6000</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -41080,7 +42036,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>280</Amount>
+				<Amount>560</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -41088,11 +42044,7 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>560</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>560</Amount>
+				<Amount>280</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schnell-Schlachtkreuzer</Name>
@@ -41108,7 +42060,7 @@
 		<MaximumSize>1250</MaximumSize>
 		<DisplaySize>625</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Carrier_01/Carrier_01</ModelName>
-		<BaseCost>7500</BaseCost>
+		<BaseCost>6000</BaseCost>
 		<ArmorReactiveRating>6</ArmorReactiveRating>
 		<IonDefense>4</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -42751,7 +43703,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>280</Amount>
+				<Amount>560</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -42759,11 +43711,7 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>560</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>560</Amount>
+				<Amount>280</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schnell-Leichtträger</Name>
@@ -42781,7 +43729,7 @@
 		<MaximumSize>855</MaximumSize>
 		<DisplaySize>433</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Cruiser_02/cruiser_02</ModelName>
-		<BaseCost>4125</BaseCost>
+		<BaseCost>3375</BaseCost>
 		<ArmorReactiveRating>6</ArmorReactiveRating>
 		<IonDefense>4</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -44016,7 +44964,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>196</Amount>
+				<Amount>392</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -44024,11 +44972,7 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>392</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>392</Amount>
+				<Amount>196</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schneller Kreuzer v2</Name>
@@ -44044,7 +44988,7 @@
 		<MaximumSize>1100</MaximumSize>
 		<DisplaySize>500</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Troop_Transport_01/troop_transport_01</ModelName>
-		<BaseCost>2250</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>6</ArmorReactiveRating>
 		<IonDefense>4</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -45044,7 +45988,7 @@
 		<MaximumSize>1325</MaximumSize>
 		<DisplaySize>667</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Battleship_02/Battleship_02</ModelName>
-		<BaseCost>8250</BaseCost>
+		<BaseCost>6750</BaseCost>
 		<ArmorReactiveRating>8</ArmorReactiveRating>
 		<IonDefense>6</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -46833,19 +47777,19 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>340</Amount>
+				<Amount>298</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>340</Amount>
+				<Amount>298</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>680</Amount>
+				<Amount>595</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>680</Amount>
+				<Amount>595</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schnell-Schlachtschiff v2</Name>
@@ -46861,7 +47805,7 @@
 		<MaximumSize>1325</MaximumSize>
 		<DisplaySize>667</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Carrier_01/Carrier_01</ModelName>
-		<BaseCost>8250</BaseCost>
+		<BaseCost>6750</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -48509,19 +49453,19 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>340</Amount>
+				<Amount>298</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>340</Amount>
+				<Amount>298</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>680</Amount>
+				<Amount>595</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>680</Amount>
+				<Amount>595</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schnell-Träger v2</Name>
@@ -48539,7 +49483,7 @@
 		<MaximumSize>925</MaximumSize>
 		<DisplaySize>450</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Cruiser_02/cruiser_02</ModelName>
-		<BaseCost>4500</BaseCost>
+		<BaseCost>3750</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -49774,19 +50718,19 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>240</Amount>
+				<Amount>210</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>240</Amount>
+				<Amount>210</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>480</Amount>
+				<Amount>420</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>480</Amount>
+				<Amount>420</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schneller Kreuzer v3</Name>
@@ -49802,7 +50746,7 @@
 		<MaximumSize>1325</MaximumSize>
 		<DisplaySize>600</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Troop_Transport_01/troop_transport_01</ModelName>
-		<BaseCost>2625</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -50932,7 +51876,7 @@
 		<MaximumSize>3050</MaximumSize>
 		<DisplaySize>3200</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Boxes_Shadowport/Boxes_Large_Station</ModelName>
-		<BaseCost>11250</BaseCost>
+		<BaseCost>7500</BaseCost>
 		<ArmorReactiveRating>9</ArmorReactiveRating>
 		<IonDefense>7</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -52829,7 +53773,7 @@
 		<MaximumSize>1300</MaximumSize>
 		<DisplaySize>833</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Colony/colony_ship</ModelName>
-		<BaseCost>3000</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -53724,7 +54668,7 @@
 		<MaximumSize>1500</MaximumSize>
 		<DisplaySize>700</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Battleship_02/Battleship_02</ModelName>
-		<BaseCost>9000</BaseCost>
+		<BaseCost>7500</BaseCost>
 		<ArmorReactiveRating>10</ArmorReactiveRating>
 		<IonDefense>7</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -55541,7 +56485,7 @@
 		<MaximumSize>1500</MaximumSize>
 		<DisplaySize>700</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Carrier_01/Carrier_01</ModelName>
-		<BaseCost>9000</BaseCost>
+		<BaseCost>7500</BaseCost>
 		<ArmorReactiveRating>8</ArmorReactiveRating>
 		<IonDefense>7</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -57217,7 +58161,7 @@
 		<MaximumSize>1500</MaximumSize>
 		<DisplaySize>700</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Troop_Transport_01/troop_transport_01</ModelName>
-		<BaseCost>3000</BaseCost>
+		<BaseCost>750</BaseCost>
 		<ArmorReactiveRating>8</ArmorReactiveRating>
 		<IonDefense>7</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -58427,7 +59371,7 @@
 		<MaximumSize>1500</MaximumSize>
 		<DisplaySize>875</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Colony/colony_ship</ModelName>
-		<BaseCost>3750</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -59338,7 +60282,7 @@
 		<MaximumSize>1800</MaximumSize>
 		<DisplaySize>767</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Battleship_02/Battleship_02</ModelName>
-		<BaseCost>11250</BaseCost>
+		<BaseCost>9000</BaseCost>
 		<ArmorReactiveRating>12</ArmorReactiveRating>
 		<IonDefense>8</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -61155,7 +62099,7 @@
 		<MaximumSize>1800</MaximumSize>
 		<DisplaySize>767</DisplaySize>
 		<ModelName>Ships/ShadowsRising/Carrier_01/Carrier_01</ModelName>
-		<BaseCost>11250</BaseCost>
+		<BaseCost>9000</BaseCost>
 		<ArmorReactiveRating>10</ArmorReactiveRating>
 		<IonDefense>8</IonDefense>
 		<EngineLimit>10</EngineLimit>
@@ -62831,12 +63775,12 @@
 		<MaximumSize>56</MaximumSize>
 		<DisplaySize>12</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>50</BaseCost>
+		<BaseCost>25</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
-		<IonDefense>0</IonDefense>
+		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.33</CountermeasuresBonus>
-		<TargetingBonus>0.08</TargetingBonus>
+		<CountermeasuresBonus>0.35</CountermeasuresBonus>
+		<TargetingBonus>0.05</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -63010,12 +63954,12 @@
 		<MaximumSize>62</MaximumSize>
 		<DisplaySize>14</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>100</BaseCost>
+		<BaseCost>50</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.37</CountermeasuresBonus>
-		<TargetingBonus>0.14</TargetingBonus>
+		<CountermeasuresBonus>0.4</CountermeasuresBonus>
+		<TargetingBonus>0.15</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -63023,7 +63967,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.24</Amount>
+				<Amount>0.25</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -63207,15 +64151,15 @@
 		<Level>2</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>18</Size>
-		<MaximumSize>58</MaximumSize>
-		<DisplaySize>12</DisplaySize>
+		<MaximumSize>64</MaximumSize>
+		<DisplaySize>14</DisplaySize>
 		<ModelName>Ships/Human/human_interceptor</ModelName>
-		<BaseCost>100</BaseCost>
+		<BaseCost>50</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.37</CountermeasuresBonus>
-		<TargetingBonus>0.35</TargetingBonus>
+		<CountermeasuresBonus>0.4</CountermeasuresBonus>
+		<TargetingBonus>0.25</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -63223,14 +64167,14 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.24</Amount>
+				<Amount>0.3</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
 		<ModelSize>
-			<X>1</X>
-			<Y>1</Y>
-			<Z>1</Z>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
 		</ModelSize>
 		<ComponentBays>
 			<ComponentBay>
@@ -63276,7 +64220,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -63293,7 +64237,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -63310,7 +64254,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -63401,29 +64345,29 @@
 		<ImageFilename>Ships/Human/Images/human_interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
-		<ShipHullId>1740</ShipHullId> <!-- Light Attack Fighter -->
+		<ShipHullId>1740</ShipHullId> <!-- Skip Fighter v2 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>3</Level>
+		<Level>6</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>18</Size>
-		<MaximumSize>69</MaximumSize>
-		<DisplaySize>15</DisplaySize>
-		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>100</BaseCost>
-		<ArmorReactiveRating>1</ArmorReactiveRating>
+		<Size>20</Size>
+		<MaximumSize>68</MaximumSize>
+		<DisplaySize>14</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Interceptor</ModelName>
+		<BaseCost>75</BaseCost>
+		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.26</CountermeasuresBonus>
-		<TargetingBonus>0.14</TargetingBonus>
+		<CountermeasuresBonus>0.5</CountermeasuresBonus>
+		<TargetingBonus>0.3</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.9</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.12</Amount>
+				<Amount>0.4</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -63436,7 +64380,7 @@
 			<ComponentBay>
 				<ComponentBayId>0</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -63474,14 +64418,14 @@
 				<MeshName>#engine0</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -63491,14 +64435,14 @@
 				<MeshName>#engine1</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -63508,14 +64452,14 @@
 				<MeshName>#engine2</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -63586,19 +64530,19 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>11</Amount>
+				<Amount>24</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>11</Amount>
+				<Amount>12</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>11</Amount>
+				<Amount>12</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
-		<Name>Leichter Angriffsjäger</Name>
-		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
+		<Name>Sprungjäger v2</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
 		<ShipHullId>1741</ShipHullId> <!-- Tactical Interceptor -->
@@ -63610,12 +64554,12 @@
 		<MaximumSize>64</MaximumSize>
 		<DisplaySize>14</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>150</BaseCost>
-		<ArmorReactiveRating>1</ArmorReactiveRating>
+		<BaseCost>75</BaseCost>
+		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.4</CountermeasuresBonus>
-		<TargetingBonus>0.26</TargetingBonus>
+		<CountermeasuresBonus>0.45</CountermeasuresBonus>
+		<TargetingBonus>0.2</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -63623,7 +64567,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.28</Amount>
+				<Amount>0.3</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -63801,29 +64745,29 @@
 		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
-		<ShipHullId>1742</ShipHullId> <!-- Attack Fighter -->
+		<ShipHullId>1742</ShipHullId> <!-- Skip Fighter v3 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>5</Level>
+		<Level>9</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>20</Size>
-		<MaximumSize>77</MaximumSize>
-		<DisplaySize>17</DisplaySize>
-		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
+		<Size>22</Size>
+		<MaximumSize>82</MaximumSize>
+		<DisplaySize>18</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Interceptor</ModelName>
 		<BaseCost>150</BaseCost>
-		<ArmorReactiveRating>1</ArmorReactiveRating>
-		<IonDefense>1</IonDefense>
+		<ArmorReactiveRating>3</ArmorReactiveRating>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.3</CountermeasuresBonus>
-		<TargetingBonus>0.26</TargetingBonus>
+		<CountermeasuresBonus>0.55</CountermeasuresBonus>
+		<TargetingBonus>0.35</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.9</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.14</Amount>
+				<Amount>0.5</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -63874,14 +64818,14 @@
 				<MeshName>#engine0</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -63891,14 +64835,14 @@
 				<MeshName>#engine1</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -63908,14 +64852,14 @@
 				<MeshName>#engine2</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64002,36 +64946,40 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>24</Amount>
+				<Amount>18</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>12</Amount>
+				<Amount>18</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>12</Amount>
+				<Amount>35</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>78</ResourceId> <!-- Hexodorium -->
+				<Amount>35</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
-		<Name>Angriffsjäger</Name>
-		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
+		<Name>Sprungjäger v3</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
 		<ShipHullId>1743</ShipHullId> <!-- Skip Fighter -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>6</Level>
+		<Level>3</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>18</Size>
 		<MaximumSize>64</MaximumSize>
 		<DisplaySize>14</DisplaySize>
 		<ModelName>Ships/Ackdarian/AckdarianFighters_Interceptor</ModelName>
-		<BaseCost>150</BaseCost>
+		<BaseCost>50</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
 		<IonDefense>1</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.4</CountermeasuresBonus>
-		<TargetingBonus>0.3</TargetingBonus>
+		<CountermeasuresBonus>0.45</CountermeasuresBonus>
+		<TargetingBonus>0.15</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -64039,7 +64987,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.32</Amount>
+				<Amount>0.35</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -64052,7 +65000,7 @@
 			<ComponentBay>
 				<ComponentBayId>0</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -64202,7 +65150,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>22</Amount>
+				<Amount>11</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -64219,27 +65167,27 @@
 	<ShipHull>
 		<ShipHullId>1744</ShipHullId> <!-- ZimZip Attack Shuttle -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
-		<Role>FighterInterceptor</Role>
-		<Level>7</Level>
+		<Role>FighterBomber</Role>
+		<Level>2</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>20</Size>
-		<MaximumSize>60</MaximumSize>
-		<DisplaySize>12</DisplaySize>
+		<Size>24</Size>
+		<MaximumSize>86</MaximumSize>
+		<DisplaySize>19</DisplaySize>
 		<ModelName>Ships/Teekan/Drone_Fighter</ModelName>
-		<BaseCost>150</BaseCost>
+		<BaseCost>50</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
-		<IonDefense>1</IonDefense>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.37</CountermeasuresBonus>
-		<TargetingBonus>0.26</TargetingBonus>
+		<CountermeasuresBonus>0.25</CountermeasuresBonus>
+		<TargetingBonus>0.3</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.55</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.18</Amount>
+				<Amount>0.1</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -64400,6 +65348,206 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+		</ComponentBays>
+		<ResourcesRequired>
+			<ResourceQuantity>
+				<ResourceId>8</ResourceId> <!-- Steel -->
+				<Amount>14</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>12</ResourceId> <!-- Polymer -->
+				<Amount>14</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>10</ResourceId> <!-- Aculon -->
+				<Amount>14</Amount>
+			</ResourceQuantity>
+		</ResourcesRequired>
+		<Name>ZimZip Angriffs-Shuttle</Name>
+		<ImageFilename>Ships/Teekan/Images/Teekan Drone_Fighter</ImageFilename>
+	</ShipHull>
+	<ShipHull>
+		<ShipHullId>1745</ShipHullId> <!-- Gyrfalcon Interceptor v2 -->
+		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
+		<Role>FighterInterceptor</Role>
+		<Level>5</Level>
+		<DesignTemplateId>-1</DesignTemplateId>
+		<Size>20</Size>
+		<MaximumSize>68</MaximumSize>
+		<DisplaySize>14</DisplaySize>
+		<ModelName>Ships/Human/human_interceptor</ModelName>
+		<BaseCost>75</BaseCost>
+		<ArmorReactiveRating>2</ArmorReactiveRating>
+		<IonDefense>1</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.45</CountermeasuresBonus>
+		<TargetingBonus>0.3</TargetingBonus>
+		<Stealth>0</Stealth>
+		<DamageReduction>0</DamageReduction>
+		<TurnRollRate>0.9</TurnRollRate>
+		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
+		<Bonuses>
+			<Bonus>
+				<Type>ShipManeuvering</Type>
+				<Amount>0.35</Amount>
+				<AppliesTo>Item</AppliesTo>
+			</Bonus>
+		</Bonuses>
+		<ModelSize>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</ModelSize>
+		<ComponentBays>
+			<ComponentBay>
+				<ComponentBayId>0</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>5</MaximumComponentSize>
+				<MeshName>#weapon0</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>1</ComponentBayId>
+				<Type>Weapon</Type>
+				<MaximumComponentSize>5</MaximumComponentSize>
+				<MeshName>#weapon1</MeshName>
+				<RotationHalfArcRange>0.785</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>2</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine0</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>3</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine1</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>4</ComponentBayId>
+				<Type>Engine</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<MeshName>#engine2</MeshName>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>1</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>6</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>7</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>8</ComponentBayId>
 				<Type>General</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
@@ -64429,24 +65577,24 @@
 				<Amount>12</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
-		<Name>ZimZip Angriffs-Shuttle</Name>
-		<ImageFilename>Ships/Teekan/Images/Teekan Drone_Fighter</ImageFilename>
+		<Name>Gyrfalcon-Abfangjäger v2</Name>
+		<ImageFilename>Ships/Human/Images/human_interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
-		<ShipHullId>1745</ShipHullId> <!-- Gyrfalcon Interceptor v2 -->
+		<ShipHullId>1746</ShipHullId> <!-- Advanced Interceptor -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>8</Level>
+		<Level>7</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>19</Size>
-		<MaximumSize>65</MaximumSize>
-		<DisplaySize>14</DisplaySize>
-		<ModelName>Ships/Human/human_interceptor</ModelName>
-		<BaseCost>200</BaseCost>
-		<ArmorReactiveRating>2</ArmorReactiveRating>
+		<Size>20</Size>
+		<MaximumSize>78</MaximumSize>
+		<DisplaySize>17</DisplaySize>
+		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
+		<BaseCost>150</BaseCost>
+		<ArmorReactiveRating>3</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.4</CountermeasuresBonus>
+		<CountermeasuresBonus>0.5</CountermeasuresBonus>
 		<TargetingBonus>0.35</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
@@ -64455,20 +65603,20 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.34</Amount>
+				<Amount>0.4</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
 		<ModelSize>
-			<X>1</X>
-			<Y>1</Y>
-			<Z>1</Z>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
 		</ModelSize>
 		<ComponentBays>
 			<ComponentBay>
 				<ComponentBayId>0</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
+				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -64506,14 +65654,14 @@
 				<MeshName>#engine0</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
+					<X>0.75</X>
+					<Y>0.75</Y>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>-0.05</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64523,14 +65671,14 @@
 				<MeshName>#engine1</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
+					<X>0.75</X>
+					<Y>0.75</Y>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>-0.05</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64540,14 +65688,14 @@
 				<MeshName>#engine2</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
+					<X>0.75</X>
+					<Y>0.75</Y>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>-0.05</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64568,7 +65716,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>6</ComponentBayId>
-				<Type>General</Type>
+				<Type>Defense</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -64614,40 +65762,60 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>27</Amount>
+				<Amount>16</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>13</Amount>
+				<Amount>16</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>13</Amount>
+				<Amount>32</Amount>
+			</ResourceQuantity>
+			<ResourceQuantity>
+				<ResourceId>78</ResourceId> <!-- Hexodorium -->
+				<Amount>32</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
-		<Name>Gyrfalcon-Abfangjäger v2</Name>
-		<ImageFilename>Ships/Human/Images/human_interceptor</ImageFilename>
+		<Name>Erweiterter Abfangjäger</Name>
+		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
-		<ShipHullId>1746</ShipHullId> <!-- Advanced Interceptor -->
+		<ShipHullId>1747</ShipHullId> <!-- Skip Fighter v4 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>9</Level>
+		<Level>13</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>20</Size>
-		<MaximumSize>66</MaximumSize>
-		<DisplaySize>14</DisplaySize>
-		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>250</BaseCost>
-		<ArmorReactiveRating>2</ArmorReactiveRating>
+		<Size>28</Size>
+		<MaximumSize>98</MaximumSize>
+		<DisplaySize>21</DisplaySize>
+		<ModelName>Ships/Ackdarian/AckdarianFighters_Interceptor</ModelName>
+		<BaseCost>200</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
-		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.46</CountermeasuresBonus>
-		<TargetingBonus>0.42</TargetingBonus>
+		<EngineLimit>-1</EngineLimit>
+		<CountermeasuresBonus>0.6</CountermeasuresBonus>
+		<TargetingBonus>0.55</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -64655,211 +65823,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.36</Amount>
-				<AppliesTo>Item</AppliesTo>
-			</Bonus>
-		</Bonuses>
-		<ModelSize>
-			<X>0</X>
-			<Y>0</Y>
-			<Z>0</Z>
-		</ModelSize>
-		<ComponentBays>
-			<ComponentBay>
-				<ComponentBayId>0</ComponentBayId>
-				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
-				<MeshName>#weapon0</MeshName>
-				<RotationHalfArcRange>0.785</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>1</ComponentBayId>
-				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
-				<MeshName>#weapon1</MeshName>
-				<RotationHalfArcRange>0.785</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>2</ComponentBayId>
-				<Type>Engine</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<MeshName>#engine0</MeshName>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
-					<Z>1</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>-0.05</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>3</ComponentBayId>
-				<Type>Engine</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<MeshName>#engine1</MeshName>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
-					<Z>1</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>-0.05</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>4</ComponentBayId>
-				<Type>Engine</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<MeshName>#engine2</MeshName>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
-					<Z>1</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>-0.05</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>5</ComponentBayId>
-				<Type>Defense</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>6</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>7</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>8</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-		</ComponentBays>
-		<ResourcesRequired>
-			<ResourceQuantity>
-				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>14</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>14</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>28</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>28</Amount>
-			</ResourceQuantity>
-		</ResourcesRequired>
-		<Name>Erweiterter Abfangjäger</Name>
-		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
-	</ShipHull>
-	<ShipHull>
-		<ShipHullId>1747</ShipHullId> <!-- Strike Fighter -->
-		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
-		<Role>FighterInterceptor</Role>
-		<Level>10</Level>
-		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>24</Size>
-		<MaximumSize>81</MaximumSize>
-		<DisplaySize>17</DisplaySize>
-		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>250</BaseCost>
-		<ArmorReactiveRating>2</ArmorReactiveRating>
-		<IonDefense>2</IonDefense>
-		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.37</CountermeasuresBonus>
-		<TargetingBonus>0.4</TargetingBonus>
-		<Stealth>0</Stealth>
-		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
-		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
-		<Bonuses>
-			<Bonus>
-				<Type>ShipManeuvering</Type>
-				<Amount>0.18</Amount>
+				<Amount>0.55</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -64910,14 +65874,14 @@
 				<MeshName>#engine0</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64927,14 +65891,14 @@
 				<MeshName>#engine1</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -64944,14 +65908,14 @@
 				<MeshName>#engine2</MeshName>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
-					<X>0.75</X>
-					<Y>0.75</Y>
+					<X>0</X>
+					<Y>0</Y>
 					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>-0.05</Z>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -65038,48 +66002,48 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>17</Amount>
+				<Amount>25</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>17</Amount>
+				<Amount>25</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>34</Amount>
+				<Amount>50</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>34</Amount>
+				<Amount>50</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
-		<Name>Sturmjäger</Name>
-		<ImageFilename>Ships/Pirates/images/Pirates_Fighter_Interceptor</ImageFilename>
+		<Name>Sprungjäger v4</Name>
+		<ImageFilename>Ships/Ackdarian/Images/AckdarianFighters_Interceptor</ImageFilename>
 	</ShipHull>
 	<ShipHull>
 		<ShipHullId>1748</ShipHullId> <!-- ZimZip Attack Shuttle v2 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
-		<Role>FighterInterceptor</Role>
-		<Level>11</Level>
+		<Role>FighterBomber</Role>
+		<Level>5</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>24</Size>
-		<MaximumSize>81</MaximumSize>
-		<DisplaySize>17</DisplaySize>
+		<Size>26</Size>
+		<MaximumSize>90</MaximumSize>
+		<DisplaySize>19</DisplaySize>
 		<ModelName>Ships/Teekan/Drone_Fighter</ModelName>
-		<BaseCost>250</BaseCost>
+		<BaseCost>75</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.44</CountermeasuresBonus>
-		<TargetingBonus>0.4</TargetingBonus>
+		<CountermeasuresBonus>0.3</CountermeasuresBonus>
+		<TargetingBonus>0.35</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.55</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.24</Amount>
+				<Amount>0.15</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -65258,19 +66222,15 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>17</Amount>
+				<Amount>31</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>17</Amount>
+				<Amount>16</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>34</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>34</Amount>
+				<Amount>16</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>ZimZip Angriffs-Shuttle v2</Name>
@@ -65280,18 +66240,18 @@
 		<ShipHullId>1749</ShipHullId> <!-- Gyrfalcon Interceptor v3 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>12</Level>
+		<Level>8</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>20</Size>
-		<MaximumSize>72</MaximumSize>
-		<DisplaySize>16</DisplaySize>
+		<Size>22</Size>
+		<MaximumSize>82</MaximumSize>
+		<DisplaySize>18</DisplaySize>
 		<ModelName>Ships/Human/human_interceptor</ModelName>
-		<BaseCost>300</BaseCost>
+		<BaseCost>150</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
-		<IonDefense>3</IonDefense>
-		<EngineLimit>-1</EngineLimit>
+		<IonDefense>2</IonDefense>
+		<EngineLimit>2</EngineLimit>
 		<CountermeasuresBonus>0.5</CountermeasuresBonus>
-		<TargetingBonus>0.65</TargetingBonus>
+		<TargetingBonus>0.45</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -65299,20 +66259,20 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.42</Amount>
+				<Amount>0.45</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
 		<ModelSize>
-			<X>1</X>
-			<Y>1</Y>
-			<Z>1</Z>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
 		</ModelSize>
 		<ComponentBays>
 			<ComponentBay>
 				<ComponentBayId>0</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
+				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -65352,7 +66312,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65369,7 +66329,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65386,7 +66346,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65412,7 +66372,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>6</ComponentBayId>
-				<Type>General</Type>
+				<Type>Defense</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -65458,23 +66418,39 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>16</Amount>
+				<Amount>18</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>16</Amount>
+				<Amount>18</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>32</Amount>
+				<Amount>35</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>32</Amount>
+				<Amount>35</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Gyrfalcon-Abfangjäger v3</Name>
@@ -65484,18 +66460,18 @@
 		<ShipHullId>1750</ShipHullId> <!-- Gyrfalcon Interceptor v4 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>13</Level>
+		<Level>12</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>22</Size>
-		<MaximumSize>74</MaximumSize>
-		<DisplaySize>16</DisplaySize>
+		<Size>28</Size>
+		<MaximumSize>98</MaximumSize>
+		<DisplaySize>21</DisplaySize>
 		<ModelName>Ships/Human/human_interceptor</ModelName>
-		<BaseCost>350</BaseCost>
-		<ArmorReactiveRating>3</ArmorReactiveRating>
-		<IonDefense>3</IonDefense>
+		<BaseCost>200</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
-		<CountermeasuresBonus>0.54</CountermeasuresBonus>
-		<TargetingBonus>0.8</TargetingBonus>
+		<CountermeasuresBonus>0.55</CountermeasuresBonus>
+		<TargetingBonus>0.65</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.9</TurnRollRate>
@@ -65503,20 +66479,20 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.48</Amount>
+				<Amount>0.5</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
 		<ModelSize>
-			<X>1</X>
-			<Y>1</Y>
-			<Z>1</Z>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
 		</ModelSize>
 		<ComponentBays>
 			<ComponentBay>
 				<ComponentBayId>0</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
+				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -65556,7 +66532,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65573,7 +66549,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65590,7 +66566,7 @@
 				<DisplayEffectRescaleFactor>
 					<X>0</X>
 					<Y>0</Y>
-					<Z>0</Z>
+					<Z>1</Z>
 				</DisplayEffectRescaleFactor>
 				<DisplayEffectOffset>
 					<X>0</X>
@@ -65616,7 +66592,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>6</ComponentBayId>
-				<Type>General</Type>
+				<Type>Defense</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -65662,23 +66638,39 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>9</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>18</Amount>
+				<Amount>25</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>18</Amount>
+				<Amount>25</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>35</Amount>
+				<Amount>50</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>35</Amount>
+				<Amount>50</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Gyrfalcon-Abfangjäger v4</Name>
@@ -65688,26 +66680,26 @@
 		<ShipHullId>1751</ShipHullId> <!-- Superiority Fighter -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>14</Level>
+		<Level>10</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>25</Size>
-		<MaximumSize>88</MaximumSize>
-		<DisplaySize>19</DisplaySize>
+		<MaximumSize>84</MaximumSize>
+		<DisplaySize>18</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>350</BaseCost>
-		<ArmorReactiveRating>3</ArmorReactiveRating>
-		<IonDefense>3</IonDefense>
-		<EngineLimit>-1</EngineLimit>
-		<CountermeasuresBonus>0.5</CountermeasuresBonus>
-		<TargetingBonus>0.58</TargetingBonus>
+		<BaseCost>175</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
+		<IonDefense>2</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.55</CountermeasuresBonus>
+		<TargetingBonus>0.45</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.9</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.3</Amount>
+				<Amount>0.4</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -65907,27 +66899,27 @@
 	<ShipHull>
 		<ShipHullId>1752</ShipHullId> <!-- ZimZip Attack Shuttle v3 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
-		<Role>FighterInterceptor</Role>
-		<Level>15</Level>
+		<Role>FighterBomber</Role>
+		<Level>8</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>25</Size>
-		<MaximumSize>88</MaximumSize>
-		<DisplaySize>19</DisplaySize>
+		<Size>28</Size>
+		<MaximumSize>102</MaximumSize>
+		<DisplaySize>22</DisplaySize>
 		<ModelName>Ships/Teekan/Drone_Fighter</ModelName>
-		<BaseCost>350</BaseCost>
+		<BaseCost>150</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
-		<IonDefense>3</IonDefense>
-		<EngineLimit>-1</EngineLimit>
-		<CountermeasuresBonus>0.54</CountermeasuresBonus>
+		<IonDefense>4</IonDefense>
+		<EngineLimit>2</EngineLimit>
+		<CountermeasuresBonus>0.4</CountermeasuresBonus>
 		<TargetingBonus>0.5</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.55</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.36</Amount>
+				<Amount>0.2</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -65957,7 +66949,7 @@
 			<ComponentBay>
 				<ComponentBayId>1</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
+				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#weapon0</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -66056,7 +67048,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>7</ComponentBayId>
-				<Type>General</Type>
+				<Type>Defense</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -66102,23 +67094,39 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>10</ComponentBayId>
+				<Type>General</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>20</Amount>
+				<Amount>22</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>20</Amount>
+				<Amount>22</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>40</Amount>
+				<Amount>45</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>40</Amount>
+				<Amount>45</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>ZimZip Angriffs-Shuttle v3</Name>
@@ -66128,26 +67136,26 @@
 		<ShipHullId>1753</ShipHullId> <!-- Superiority Fighter v2 -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterInterceptor</Role>
-		<Level>16</Level>
+		<Level>11</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>26</Size>
-		<MaximumSize>89</MaximumSize>
-		<DisplaySize>19</DisplaySize>
+		<MaximumSize>92</MaximumSize>
+		<DisplaySize>20</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Interceptor</ModelName>
-		<BaseCost>400</BaseCost>
+		<BaseCost>200</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
-		<IonDefense>4</IonDefense>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
-		<CountermeasuresBonus>0.54</CountermeasuresBonus>
-		<TargetingBonus>0.7</TargetingBonus>
+		<CountermeasuresBonus>0.55</CountermeasuresBonus>
+		<TargetingBonus>0.55</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
-		<TurnRollRate>0.75</TurnRollRate>
+		<TurnRollRate>0.9</TurnRollRate>
 		<MaximumTurnRollAngle>1.57</MaximumTurnRollAngle>
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.36</Amount>
+				<Amount>0.45</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -66351,15 +67359,15 @@
 		<Level>0</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>20</Size>
-		<MaximumSize>76</MaximumSize>
+		<MaximumSize>75</MaximumSize>
 		<DisplaySize>17</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>50</BaseCost>
+		<BaseCost>25</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
-		<IonDefense>0</IonDefense>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.12</CountermeasuresBonus>
-		<TargetingBonus>0.08</TargetingBonus>
+		<CountermeasuresBonus>0.05</CountermeasuresBonus>
+		<TargetingBonus>0.2</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -66367,7 +67375,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.08</Amount>
+				<Amount>0.1</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -66397,7 +67405,7 @@
 			<ComponentBay>
 				<ComponentBayId>1</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon1</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -66546,16 +67554,16 @@
 		<Role>FighterBomber</Role>
 		<Level>1</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>21</Size>
-		<MaximumSize>83</MaximumSize>
+		<Size>22</Size>
+		<MaximumSize>84</MaximumSize>
 		<DisplaySize>19</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>100</BaseCost>
+		<BaseCost>50</BaseCost>
 		<ArmorReactiveRating>1</ArmorReactiveRating>
-		<IonDefense>1</IonDefense>
+		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.16</CountermeasuresBonus>
-		<TargetingBonus>0.16</TargetingBonus>
+		<CountermeasuresBonus>0.1</CountermeasuresBonus>
+		<TargetingBonus>0.3</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -66593,7 +67601,7 @@
 			<ComponentBay>
 				<ComponentBayId>1</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon1</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -66760,18 +67768,18 @@
 		<ShipHullId>1756</ShipHullId> <!-- Medium Bomber -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterBomber</Role>
-		<Level>2</Level>
+		<Level>4</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>24</Size>
 		<MaximumSize>86</MaximumSize>
 		<DisplaySize>19</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>150</BaseCost>
+		<BaseCost>75</BaseCost>
 		<ArmorReactiveRating>2</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.22</CountermeasuresBonus>
-		<TargetingBonus>0.26</TargetingBonus>
+		<CountermeasuresBonus>0.15</CountermeasuresBonus>
+		<TargetingBonus>0.35</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -66779,7 +67787,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.12</Amount>
+				<Amount>0.15</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -66809,7 +67817,7 @@
 			<ComponentBay>
 				<ComponentBayId>1</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon1</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -66979,15 +67987,15 @@
 		<Level>3</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
 		<Size>24</Size>
-		<MaximumSize>92</MaximumSize>
-		<DisplaySize>20</DisplaySize>
+		<MaximumSize>86</MaximumSize>
+		<DisplaySize>19</DisplaySize>
 		<ModelName>Ships/Ackdarian/AckdarianFighters_Bomber</ModelName>
-		<BaseCost>150</BaseCost>
-		<ArmorReactiveRating>2</ArmorReactiveRating>
+		<BaseCost>50</BaseCost>
+		<ArmorReactiveRating>1</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.22</CountermeasuresBonus>
-		<TargetingBonus>0.26</TargetingBonus>
+		<CountermeasuresBonus>0.15</CountermeasuresBonus>
+		<TargetingBonus>0.35</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -66995,7 +68003,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.14</Amount>
+				<Amount>0.15</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -67025,7 +68033,7 @@
 			<ComponentBay>
 				<ComponentBayId>1</ComponentBayId>
 				<Type>Weapon</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
+				<MaximumComponentSize>5</MaximumComponentSize>
 				<MeshName>#weapon1</MeshName>
 				<RotationHalfArcRange>0.785</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -67124,7 +68132,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>7</ComponentBayId>
-				<Type>Defense</Type>
+				<Type>General</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -67170,27 +68178,11 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>10</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>29</Amount>
+				<Amount>14</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -67208,18 +68200,18 @@
 		<ShipHullId>1758</ShipHullId> <!-- Strike Bomber -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterBomber</Role>
-		<Level>4</Level>
+		<Level>7</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>25</Size>
-		<MaximumSize>93</MaximumSize>
-		<DisplaySize>20</DisplaySize>
+		<Size>26</Size>
+		<MaximumSize>98</MaximumSize>
+		<DisplaySize>22</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>250</BaseCost>
+		<BaseCost>150</BaseCost>
 		<ArmorReactiveRating>3</ArmorReactiveRating>
-		<IonDefense>3</IonDefense>
+		<IonDefense>4</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.26</CountermeasuresBonus>
-		<TargetingBonus>0.36</TargetingBonus>
+		<CountermeasuresBonus>0.25</CountermeasuresBonus>
+		<TargetingBonus>0.5</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -67227,7 +68219,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.14</Amount>
+				<Amount>0.2</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -67422,19 +68414,19 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>18</Amount>
+				<Amount>21</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>18</Amount>
+				<Amount>21</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>35</Amount>
+				<Amount>42</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>35</Amount>
+				<Amount>42</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Jagdbomber</Name>
@@ -67444,18 +68436,18 @@
 		<ShipHullId>1759</ShipHullId> <!-- Heavy Bomber -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterBomber</Role>
-		<Level>5</Level>
+		<Level>10</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>27</Size>
-		<MaximumSize>101</MaximumSize>
+		<Size>28</Size>
+		<MaximumSize>100</MaximumSize>
 		<DisplaySize>22</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>300</BaseCost>
+		<BaseCost>175</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>4</IonDefense>
 		<EngineLimit>2</EngineLimit>
 		<CountermeasuresBonus>0.3</CountermeasuresBonus>
-		<TargetingBonus>0.48</TargetingBonus>
+		<TargetingBonus>0.55</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -67463,7 +68455,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.16</Amount>
+				<Amount>0.25</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -67654,22 +68646,6 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>11</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
@@ -67682,11 +68658,11 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>43</Amount>
+				<Amount>45</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>43</Amount>
+				<Amount>45</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schwerer Bomber</Name>
@@ -67696,18 +68672,18 @@
 		<ShipHullId>1760</ShipHullId> <!-- Assault Bomber -->
 		<RaceId>244</RaceId> <!-- Pirate Smuggler -->
 		<Role>FighterBomber</Role>
-		<Level>6</Level>
+		<Level>11</Level>
 		<DesignTemplateId>-1</DesignTemplateId>
-		<Size>28</Size>
-		<MaximumSize>107</MaximumSize>
-		<DisplaySize>24</DisplaySize>
+		<Size>30</Size>
+		<MaximumSize>106</MaximumSize>
+		<DisplaySize>23</DisplaySize>
 		<ModelName>Ships/Pirates/Pirates_Fighter_Bomber</ModelName>
-		<BaseCost>400</BaseCost>
-		<ArmorReactiveRating>5</ArmorReactiveRating>
-		<IonDefense>5</IonDefense>
+		<BaseCost>200</BaseCost>
+		<ArmorReactiveRating>4</ArmorReactiveRating>
+		<IonDefense>4</IonDefense>
 		<EngineLimit>2</EngineLimit>
-		<CountermeasuresBonus>0.38</CountermeasuresBonus>
-		<TargetingBonus>0.6</TargetingBonus>
+		<CountermeasuresBonus>0.35</CountermeasuresBonus>
+		<TargetingBonus>0.65</TargetingBonus>
 		<Stealth>0</Stealth>
 		<DamageReduction>0</DamageReduction>
 		<TurnRollRate>0.55</TurnRollRate>
@@ -67715,7 +68691,7 @@
 		<Bonuses>
 			<Bonus>
 				<Type>ShipManeuvering</Type>
-				<Amount>0.18</Amount>
+				<Amount>0.25</Amount>
 				<AppliesTo>Item</AppliesTo>
 			</Bonus>
 		</Bonuses>
@@ -67761,23 +68737,6 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>2</ComponentBayId>
-				<Type>Weapon</Type>
-				<MaximumComponentSize>5</MaximumComponentSize>
-				<MeshName>#weapon2</MeshName>
-				<RotationHalfArcRange>0.785</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>3</ComponentBayId>
 				<Type>Engine</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#engine0</MeshName>
@@ -67794,7 +68753,7 @@
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
-				<ComponentBayId>4</ComponentBayId>
+				<ComponentBayId>3</ComponentBayId>
 				<Type>Engine</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#engine1</MeshName>
@@ -67811,7 +68770,7 @@
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
-				<ComponentBayId>5</ComponentBayId>
+				<ComponentBayId>4</ComponentBayId>
 				<Type>Engine</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<MeshName>#engine2</MeshName>
@@ -67825,6 +68784,22 @@
 					<X>0</X>
 					<Y>0</Y>
 					<Z>-0.05</Z>
+				</DisplayEffectOffset>
+			</ComponentBay>
+			<ComponentBay>
+				<ComponentBayId>5</ComponentBayId>
+				<Type>Defense</Type>
+				<MaximumComponentSize>10</MaximumComponentSize>
+				<RotationHalfArcRange>0</RotationHalfArcRange>
+				<DisplayEffectRescaleFactor>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</DisplayEffectRescaleFactor>
+				<DisplayEffectOffset>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
 			<ComponentBay>
@@ -67861,7 +68836,7 @@
 			</ComponentBay>
 			<ComponentBay>
 				<ComponentBayId>8</ComponentBayId>
-				<Type>Defense</Type>
+				<Type>General</Type>
 				<MaximumComponentSize>10</MaximumComponentSize>
 				<RotationHalfArcRange>0</RotationHalfArcRange>
 				<DisplayEffectRescaleFactor>
@@ -67923,39 +68898,23 @@
 					<Z>0</Z>
 				</DisplayEffectOffset>
 			</ComponentBay>
-			<ComponentBay>
-				<ComponentBayId>12</ComponentBayId>
-				<Type>General</Type>
-				<MaximumComponentSize>10</MaximumComponentSize>
-				<RotationHalfArcRange>0</RotationHalfArcRange>
-				<DisplayEffectRescaleFactor>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectRescaleFactor>
-				<DisplayEffectOffset>
-					<X>0</X>
-					<Y>0</Y>
-					<Z>0</Z>
-				</DisplayEffectOffset>
-			</ComponentBay>
 		</ComponentBays>
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>25</Amount>
+				<Amount>27</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>25</Amount>
+				<Amount>27</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>50</Amount>
+				<Amount>54</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>50</Amount>
+				<Amount>54</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Angriffsbomber</Name>

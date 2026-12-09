@@ -52,6 +52,14 @@
 				<ReactorFuelResourceId>14</ReactorFuelResourceId>
 				<ReactorFuelUnitsForFullCharge>0.48</ReactorFuelUnitsForFullCharge>
 			</ComponentStats>
+			<ComponentStats>
+				<ComponentIonDefense>8</ComponentIonDefense>
+				<CrewRequirement>5</CrewRequirement>
+				<ReactorEnergyOutputPerSecond>316</ReactorEnergyOutputPerSecond>
+				<ReactorEnergyStorageCapacity>539</ReactorEnergyStorageCapacity>
+				<ReactorFuelResourceId>14</ReactorFuelResourceId>
+				<ReactorFuelUnitsForFullCharge>0.5</ReactorFuelUnitsForFullCharge>
+			</ComponentStats>
 		</Values>
 		<Name>Novacore-Reaktor</Name>
 		<ImageFilename>Environment/Components/145-Novacore Reactor</ImageFilename>
@@ -82,7 +90,7 @@
 				<ReactorEnergyOutputPerSecond>30</ReactorEnergyOutputPerSecond>
 				<ReactorEnergyStorageCapacity>72</ReactorEnergyStorageCapacity>
 				<ReactorFuelResourceId>14</ReactorFuelResourceId>
-				<ReactorFuelUnitsForFullCharge>0.4</ReactorFuelUnitsForFullCharge>
+				<ReactorFuelUnitsForFullCharge>0.2</ReactorFuelUnitsForFullCharge>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>2</ComponentIonDefense>
@@ -90,7 +98,7 @@
 				<ReactorEnergyOutputPerSecond>39</ReactorEnergyOutputPerSecond>
 				<ReactorEnergyStorageCapacity>90</ReactorEnergyStorageCapacity>
 				<ReactorFuelResourceId>14</ReactorFuelResourceId>
-				<ReactorFuelUnitsForFullCharge>0.4</ReactorFuelUnitsForFullCharge>
+				<ReactorFuelUnitsForFullCharge>0.2</ReactorFuelUnitsForFullCharge>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>4</ComponentIonDefense>
@@ -98,7 +106,7 @@
 				<ReactorEnergyOutputPerSecond>51</ReactorEnergyOutputPerSecond>
 				<ReactorEnergyStorageCapacity>113</ReactorEnergyStorageCapacity>
 				<ReactorFuelResourceId>14</ReactorFuelResourceId>
-				<ReactorFuelUnitsForFullCharge>0.45</ReactorFuelUnitsForFullCharge>
+				<ReactorFuelUnitsForFullCharge>0.23</ReactorFuelUnitsForFullCharge>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>6</ComponentIonDefense>
@@ -106,7 +114,15 @@
 				<ReactorEnergyOutputPerSecond>66</ReactorEnergyOutputPerSecond>
 				<ReactorEnergyStorageCapacity>141</ReactorEnergyStorageCapacity>
 				<ReactorFuelResourceId>14</ReactorFuelResourceId>
-				<ReactorFuelUnitsForFullCharge>0.48</ReactorFuelUnitsForFullCharge>
+				<ReactorFuelUnitsForFullCharge>0.24</ReactorFuelUnitsForFullCharge>
+			</ComponentStats>
+			<ComponentStats>
+				<ComponentIonDefense>7</ComponentIonDefense>
+				<FuelStorageCapacity>162</FuelStorageCapacity>
+				<ReactorEnergyOutputPerSecond>79</ReactorEnergyOutputPerSecond>
+				<ReactorEnergyStorageCapacity>162</ReactorEnergyStorageCapacity>
+				<ReactorFuelResourceId>14</ReactorFuelResourceId>
+				<ReactorFuelUnitsForFullCharge>0.25</ReactorFuelUnitsForFullCharge>
 			</ComponentStats>
 		</Values>
 		<Name>Novacore-Reaktor [Jäger]</Name>
@@ -150,11 +166,11 @@
 				<IonDamageDefense>25</IonDamageDefense>
 				<ShieldRechargeRate>1</ShieldRechargeRate>
 				<ShieldRechargeEnergyUsage>5</ShieldRechargeEnergyUsage>
-				<ShieldResistance>3</ShieldResistance>
+				<ShieldResistance>4</ShieldResistance>
 				<ShieldStrength>340</ShieldStrength>
 				<ShieldPenetrationChance>0.05</ShieldPenetrationChance>
 				<ShieldPenetrationRatio>0.35</ShieldPenetrationRatio>
-				<StaticEnergyUsed>4</StaticEnergyUsed>
+				<StaticEnergyUsed>6</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>2</ComponentIonDefense>
@@ -162,11 +178,11 @@
 				<IonDamageDefense>30</IonDamageDefense>
 				<ShieldRechargeRate>1.5</ShieldRechargeRate>
 				<ShieldRechargeEnergyUsage>8</ShieldRechargeEnergyUsage>
-				<ShieldResistance>5</ShieldResistance>
+				<ShieldResistance>6</ShieldResistance>
 				<ShieldStrength>440</ShieldStrength>
 				<ShieldPenetrationChance>0.02</ShieldPenetrationChance>
 				<ShieldPenetrationRatio>0.3</ShieldPenetrationRatio>
-				<StaticEnergyUsed>6</StaticEnergyUsed>
+				<StaticEnergyUsed>8</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>3</ComponentIonDefense>
@@ -174,9 +190,9 @@
 				<IonDamageDefense>35</IonDamageDefense>
 				<ShieldRechargeRate>2.5</ShieldRechargeRate>
 				<ShieldRechargeEnergyUsage>13</ShieldRechargeEnergyUsage>
-				<ShieldResistance>6</ShieldResistance>
+				<ShieldResistance>7</ShieldResistance>
 				<ShieldStrength>650</ShieldStrength>
-				<StaticEnergyUsed>8</StaticEnergyUsed>
+				<StaticEnergyUsed>10</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>5</ComponentIonDefense>
@@ -184,9 +200,9 @@
 				<IonDamageDefense>50</IonDamageDefense>
 				<ShieldRechargeRate>4</ShieldRechargeRate>
 				<ShieldRechargeEnergyUsage>21</ShieldRechargeEnergyUsage>
-				<ShieldResistance>7</ShieldResistance>
+				<ShieldResistance>8</ShieldResistance>
 				<ShieldStrength>1100</ShieldStrength>
-				<StaticEnergyUsed>12</StaticEnergyUsed>
+				<StaticEnergyUsed>13</StaticEnergyUsed>
 			</ComponentStats>
 		</Values>
 		<Name>Blasenschilde</Name>
@@ -233,7 +249,7 @@
 				<ShieldStrength>68</ShieldStrength>
 				<ShieldPenetrationChance>0.05</ShieldPenetrationChance>
 				<ShieldPenetrationRatio>0.35</ShieldPenetrationRatio>
-				<StaticEnergyUsed>1</StaticEnergyUsed>
+				<StaticEnergyUsed>2</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>2</ComponentIonDefense>
@@ -251,9 +267,9 @@
 				<IonDamageDefense>35</IonDamageDefense>
 				<ShieldRechargeRate>0.75</ShieldRechargeRate>
 				<ShieldRechargeEnergyUsage>3</ShieldRechargeEnergyUsage>
-				<ShieldResistance>3</ShieldResistance>
+				<ShieldResistance>4</ShieldResistance>
 				<ShieldStrength>130</ShieldStrength>
-				<StaticEnergyUsed>2</StaticEnergyUsed>
+				<StaticEnergyUsed>3</StaticEnergyUsed>
 			</ComponentStats>
 			<ComponentStats>
 				<ComponentIonDefense>5</ComponentIonDefense>
@@ -262,7 +278,7 @@
 				<ShieldRechargeEnergyUsage>5</ShieldRechargeEnergyUsage>
 				<ShieldResistance>4</ShieldResistance>
 				<ShieldStrength>220</ShieldStrength>
-				<StaticEnergyUsed>3</StaticEnergyUsed>
+				<StaticEnergyUsed>4</StaticEnergyUsed>
 			</ComponentStats>
 		</Values>
 		<Name>Blasenschilde [Jäger]</Name>

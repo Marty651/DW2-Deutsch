@@ -4,20 +4,20 @@
 		<ResearchProjectId>789</ResearchProjectId>
 		<Name>Sklaverei-Zentrum (2)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>880</Size>
+		<Size>960</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>1500</Money>
 			<Resources>
 				<ResourceQuantity>
 					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>218</Row>
+		<Row>228</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -26,7 +26,7 @@
 		</AllowedRaceIds>
 		<PrerequisiteProjects>
 			<ResearchPath>
-				<ResearchProjectId>415</ResearchProjectId> <!-- Coordinated Control -->
+				<ResearchProjectId>425</ResearchProjectId> <!-- Planetary Governance -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -43,20 +43,24 @@
 		<ResearchProjectId>790</ResearchProjectId>
 		<Name>Geheimdienst-Zentrum (3)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1760</Size>
+		<Size>2880</Size>
 		<InitiationCost>
-			<Money>4500</Money>
+			<Money>5000</Money>
 			<Resources>
 				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>450</Amount>
+					<Amount>500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>3</Column>
-		<Row>142</Row>
+		<Column>4</Column>
+		<Row>151</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -82,36 +86,36 @@
 		<ResearchProjectId>796</ResearchProjectId>
 		<Name>Super-schnelle Hyperantriebe 1/4(2)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1320</Size>
+		<Size>1440</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>2250</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>200</Amount>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>200</Amount>
+					<Amount>225</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>200</Amount>
+					<Amount>225</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>450</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>80</Row>
+		<Row>85</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -140,29 +144,29 @@
 		<ResearchProjectId>797</ResearchProjectId>
 		<Name>Super-schnelle Hyperantriebe 2/4(3)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>2640</Size>
+		<Size>2304</Size>
 		<InitiationCost>
 			<Money>4500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>450</Amount>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>900</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
 					<Amount>450</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>900</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
 					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
 					<Amount>450</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>900</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -173,7 +177,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>80</Row>
+		<Row>85</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -202,29 +206,29 @@
 		<ResearchProjectId>798</ResearchProjectId>
 		<Name>Super-schnelle Hyperantriebe 3/4(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>7920</Size>
+		<Size>6912</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>15000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>3000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>3000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>3000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
+					<Amount>3000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -235,7 +239,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>80</Row>
+		<Row>85</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -264,29 +268,29 @@
 		<ResearchProjectId>799</ResearchProjectId>
 		<Name>Super-schnelle Hyperantriebe 4m(7)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>71280</Size>
+		<Size>62208</Size>
 		<InitiationCost>
-			<Money>24500</Money>
+			<Money>37500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>2450</Amount>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>7500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>2450</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>7500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>7500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>7500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>2450</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>2450</Amount>
+					<Amount>7500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -297,7 +301,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>80</Row>
+		<Row>85</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>10</RaceId> <!-- Dhayut -->
@@ -321,5 +325,281 @@
 			</Component>
 		</Components>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1096</ResearchProjectId>
+		<Name>Ultimative Impulsantriebe</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>248832</Size>
+		<InitiationCost>
+			<Money>52500</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>10500</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchHyperDrive</ResearchBonusType>
+			<ResearchBonusAmount>0.5</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>8</Column>
+		<Row>85</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>799</ResearchProjectId> <!-- Unified Pulse Jump Theory -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<Components>
+			<Component>
+				<ComponentId>370</ComponentId> <!-- Velocity Drive -->
+				<Level>4</Level>
+			</Component>
+		</Components>
+		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1099</ResearchProjectId>
+		<Name>Verbesserte Sprungreichweite beim „Velocity Drive“</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>51840</Size>
+		<InitiationCost>
+			<Money>50000</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchHyperDrive</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>83</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>1096</ResearchProjectId> <!-- Ultimate Pulse Jump Drives -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>370</ComponentId> <!-- Velocity Drive -->
+				<Values>
+					<ComponentStats>
+						<HyperDriveJumpRange>0.05</HyperDriveJumpRange>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1100</ResearchProjectId>
+		<Name>Verbesserte Antriebsgeschwindigkeit</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>51840</Size>
+		<InitiationCost>
+			<Money>50000</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchHyperDrive</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>84</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>1096</ResearchProjectId> <!-- Ultimate Pulse Jump Drives -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>370</ComponentId> <!-- Velocity Drive -->
+				<Values>
+					<ComponentStats>
+						<HyperDriveSpeed>0.05</HyperDriveSpeed>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1101</ResearchProjectId>
+		<Name>Verbesserte Aufladung des Velocity-Antriebs</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>51840</Size>
+		<InitiationCost>
+			<Money>50000</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>3</ResourceId> <!-- Kaasian Crystal -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>2</ResourceId> <!-- Osalia -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>10000</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchHyperDrive</ResearchBonusType>
+			<ResearchBonusAmount>0.9</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>9</Column>
+		<Row>85</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>1096</ResearchProjectId> <!-- Ultimate Pulse Jump Drives -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>10</RaceId> <!-- Dhayut -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<RepeatableTechLimit>1000</RepeatableTechLimit>
+		<RepeatableComponentValues>
+			<ComponentValues>
+				<ComponentId>370</ComponentId> <!-- Velocity Drive -->
+				<Values>
+					<ComponentStats>
+						<HyperDriveRechargeTime>-0.05</HyperDriveRechargeTime>
+					</ComponentStats>
+				</Values>
+			</ComponentValues>
+		</RepeatableComponentValues>
 	</ResearchProjectDefinition>
 </ArrayOfResearchProjectDefinition>

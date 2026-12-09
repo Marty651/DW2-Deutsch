@@ -10,7 +10,7 @@
 		<MaximumSize>3200</MaximumSize>
 		<DisplaySize>1800</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Carrier</ModelName>
-		<BaseCost>0</BaseCost>
+		<BaseCost>8000</BaseCost>
 		<ArmorReactiveRating>8</ArmorReactiveRating>
 		<IonDefense>6</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -1218,7 +1218,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>420</Amount>
+				<Amount>840</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -1226,11 +1226,7 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>840</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>840</Amount>
+				<Amount>420</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schwarm-Träger</Name>
@@ -1640,7 +1636,7 @@
 		<MaximumSize>620</MaximumSize>
 		<DisplaySize>267</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Frigate</ModelName>
-		<BaseCost>1500</BaseCost>
+		<BaseCost>1000</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -2252,7 +2248,7 @@
 		<MaximumSize>800</MaximumSize>
 		<DisplaySize>340</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Destroyer</ModelName>
-		<BaseCost>2750</BaseCost>
+		<BaseCost>1500</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -2912,7 +2908,7 @@
 		<MaximumSize>800</MaximumSize>
 		<DisplaySize>340</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Destroyer_01</ModelName>
-		<BaseCost>2750</BaseCost>
+		<BaseCost>1575</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -3508,7 +3504,7 @@
 		<MaximumSize>800</MaximumSize>
 		<DisplaySize>340</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Destroyer_03</ModelName>
-		<BaseCost>2750</BaseCost>
+		<BaseCost>1575</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -4104,7 +4100,7 @@
 		<MaximumSize>620</MaximumSize>
 		<DisplaySize>267</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Frigate_01</ModelName>
-		<BaseCost>1500</BaseCost>
+		<BaseCost>1050</BaseCost>
 		<ArmorReactiveRating>4</ArmorReactiveRating>
 		<IonDefense>2</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -4640,7 +4636,7 @@
 		<MaximumSize>900</MaximumSize>
 		<DisplaySize>442</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Cruiser_01</ModelName>
-		<BaseCost>6000</BaseCost>
+		<BaseCost>4000</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -5579,15 +5575,15 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>420</Amount>
+				<Amount>360</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
-				<Amount>210</Amount>
+				<Amount>180</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>210</Amount>
+				<Amount>180</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schwarm-Kreuzer</Name>
@@ -5603,7 +5599,7 @@
 		<MaximumSize>900</MaximumSize>
 		<DisplaySize>442</DisplaySize>
 		<ModelName>Ships/Hive/Hive_Ship_Cruiser_02</ModelName>
-		<BaseCost>6000</BaseCost>
+		<BaseCost>4500</BaseCost>
 		<ArmorReactiveRating>7</ArmorReactiveRating>
 		<IonDefense>5</IonDefense>
 		<EngineLimit>-1</EngineLimit>
@@ -6542,7 +6538,7 @@
 		<ResourcesRequired>
 			<ResourceQuantity>
 				<ResourceId>8</ResourceId> <!-- Steel -->
-				<Amount>210</Amount>
+				<Amount>420</Amount>
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>12</ResourceId> <!-- Polymer -->
@@ -6550,11 +6546,7 @@
 			</ResourceQuantity>
 			<ResourceQuantity>
 				<ResourceId>10</ResourceId> <!-- Aculon -->
-				<Amount>420</Amount>
-			</ResourceQuantity>
-			<ResourceQuantity>
-				<ResourceId>78</ResourceId> <!-- Hexodorium -->
-				<Amount>420</Amount>
+				<Amount>210</Amount>
 			</ResourceQuantity>
 		</ResourcesRequired>
 		<Name>Schwarm-Kreuzer</Name>

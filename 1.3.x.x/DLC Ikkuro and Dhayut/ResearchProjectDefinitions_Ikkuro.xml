@@ -2,30 +2,22 @@
 <ArrayOfResearchProjectDefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 	<ResearchProjectDefinition>
 		<ResearchProjectId>319</ResearchProjectId>
-		<Name>Fusions-Strahlen 1/3(2)</Name>
+		<Name>Fusionsprojektionsstrahlen</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1000</Size>
+		<Size>180</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>300</Money>
 			<Resources>
 				<ResourceQuantity>
 					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>11</ResourceId> <!-- Cuprica -->
-					<Amount>200</Amount>
+					<Amount>60</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>2</Column>
-		<Row>9</Row>
+		<Column>1</Column>
+		<Row>11</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -39,21 +31,9 @@
 				<Priority>0</Priority>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
 			</ResearchPath>
-			<ResearchPath>
-				<ResearchProjectId>333</ResearchProjectId> <!-- Quantum Exploitation -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
-				<Priority>0</Priority>
-				<RaceId>5</RaceId> <!-- Ikkuro -->
-			</ResearchPath>
-			<ResearchPath>
-				<ResearchProjectId>331</ResearchProjectId> <!-- Fusion Physics -->
-				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
-				<Priority>0</Priority>
-				<RaceId>5</RaceId> <!-- Ikkuro -->
-			</ResearchPath>
 		</PrerequisiteProjects>
 		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
-		<PrerequisiteProjectsMinimumPathCount>2</PrerequisiteProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>1</PrerequisiteProjectsMinimumPathCount>
 		<Components>
 			<Component>
 				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
@@ -78,24 +58,24 @@
 		<ResearchProjectId>330</ResearchProjectId>
 		<Name>Bessere Enterkapseln 1/4(1)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>165</Size>
+		<Size>180</Size>
 		<InitiationCost>
-			<Money>500</Money>
+			<Money>300</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>50</Amount>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>60</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>50</Amount>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>60</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>1</Column>
-		<Row>102</Row>
+		<Row>107</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -125,28 +105,28 @@
 		<Name>Organische Reparatur-Hüllen 1/3(2)</Name>
 		<Description>Platzhalter für Ikkuro</Description>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>880</Size>
+		<Size>960</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>1500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>150</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>129</Row>
+		<Row>138</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -175,24 +155,32 @@
 		<ResearchProjectId>377</ResearchProjectId>
 		<Name>Bessere Enterkapseln 2/4(3)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1760</Size>
+		<Size>1536</Size>
 		<InitiationCost>
-			<Money>4500</Money>
+			<Money>3000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>450</Amount>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>600</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>450</Amount>
+					<Amount>600</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>300</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.2</ResearchBonusAmount>
+		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>3</Column>
-		<Row>102</Row>
+		<Row>107</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -221,21 +209,25 @@
 		<ResearchProjectId>486</ResearchProjectId>
 		<Name>Fusions-Strahlen 3/3(6)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>18000</Size>
+		<Size>4608</Size>
 		<InitiationCost>
-			<Money>18000</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1800</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>11</ResourceId> <!-- Cuprica -->
-					<Amount>1800</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>2000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -245,8 +237,8 @@
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>6</Column>
-		<Row>9</Row>
+		<Column>5</Column>
+		<Row>11</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -255,7 +247,7 @@
 		</AllowedRaceIds>
 		<PrerequisiteProjects>
 			<ResearchPath>
-				<ResearchProjectId>774</ResearchProjectId> <!-- Improved Fusion Weapons -->
+				<ResearchProjectId>774</ResearchProjectId> <!-- Improved Fusion Projection -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -266,19 +258,19 @@
 		<Components>
 			<Component>
 				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
-				<Level>2</Level>
+				<Level>3</Level>
 			</Component>
 			<Component>
 				<ComponentId>256</ComponentId> <!-- Fusion Beam [S] -->
-				<Level>2</Level>
+				<Level>3</Level>
 			</Component>
 			<Component>
 				<ComponentId>259</ComponentId> <!-- Fusion Beam [M] -->
-				<Level>2</Level>
+				<Level>3</Level>
 			</Component>
 			<Component>
 				<ComponentId>254</ComponentId> <!-- Fusion Beam [L] -->
-				<Level>2</Level>
+				<Level>3</Level>
 			</Component>
 		</Components>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -287,21 +279,21 @@
 		<ResearchProjectId>494</ResearchProjectId>
 		<Name>Organische Reparatur-Hüllen 2/3(4)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>2640</Size>
+		<Size>2304</Size>
 		<InitiationCost>
-			<Money>8000</Money>
+			<Money>5000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>800</Amount>
+					<ResourceId>13</ResourceId> <!-- Carbonite -->
+					<Amount>500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>800</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>800</Amount>
+					<Amount>500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -312,7 +304,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>4</Column>
-		<Row>129</Row>
+		<Row>138</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -341,17 +333,21 @@
 		<ResearchProjectId>511</ResearchProjectId>
 		<Name>Bessere Enterkapseln 3/4(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>4608</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>2000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -362,7 +358,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>102</Row>
+		<Row>107</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -391,17 +387,21 @@
 		<ResearchProjectId>546</ResearchProjectId>
 		<Name>Bessere Enterkapseln 4m(7)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>47520</Size>
+		<Size>41472</Size>
 		<InitiationCost>
-			<Money>24500</Money>
+			<Money>25000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>2450</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>5000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>2450</Amount>
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>2500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -412,7 +412,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>102</Row>
+		<Row>107</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -441,21 +441,25 @@
 		<ResearchProjectId>556</ResearchProjectId>
 		<Name>Organische Reparatur-Hüllen 3m(6)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>15840</Size>
+		<Size>13824</Size>
 		<InitiationCost>
-			<Money>18000</Money>
+			<Money>15000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1800</Amount>
+					<ResourceId>13</ResourceId> <!-- Carbonite -->
+					<Amount>1500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1800</Amount>
+					<ResourceId>77</ResourceId> <!-- Dyrillium Quartz -->
+					<Amount>1500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1800</Amount>
+					<Amount>1500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -466,7 +470,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>129</Row>
+		<Row>138</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -493,23 +497,23 @@
 	</ResearchProjectDefinition>
 	<ResearchProjectDefinition>
 		<ResearchProjectId>774</ResearchProjectId>
-		<Name>Fusions-Strahlen 2/3(4)</Name>
+		<Name>Verbesserte Fusionsprojektion</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>3000</Size>
+		<Size>1536</Size>
 		<InitiationCost>
-			<Money>8000</Money>
+			<Money>3000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>800</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>800</Amount>
+					<Amount>600</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>11</ResourceId> <!-- Cuprica -->
-					<Amount>800</Amount>
+					<Amount>300</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>600</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -519,8 +523,8 @@
 		</AdditionalRequirements>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
-		<Column>4</Column>
-		<Row>9</Row>
+		<Column>3</Column>
+		<Row>11</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -529,7 +533,7 @@
 		</AllowedRaceIds>
 		<PrerequisiteProjects>
 			<ResearchPath>
-				<ResearchProjectId>319</ResearchProjectId> <!-- Focused Fusion Projection -->
+				<ResearchProjectId>1039</ResearchProjectId> <!-- Enhanced Emitter Focus -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -540,19 +544,19 @@
 		<Components>
 			<Component>
 				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
-				<Level>1</Level>
+				<Level>2</Level>
 			</Component>
 			<Component>
 				<ComponentId>256</ComponentId> <!-- Fusion Beam [S] -->
-				<Level>1</Level>
+				<Level>2</Level>
 			</Component>
 			<Component>
 				<ComponentId>259</ComponentId> <!-- Fusion Beam [M] -->
-				<Level>1</Level>
+				<Level>2</Level>
 			</Component>
 			<Component>
 				<ComponentId>254</ComponentId> <!-- Fusion Beam [L] -->
-				<Level>1</Level>
+				<Level>2</Level>
 			</Component>
 		</Components>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -561,52 +565,52 @@
 		<ResearchProjectId>791</ResearchProjectId>
 		<Name>Fortschrittl. Kolonisierung 1/2(2)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>1760</Size>
+		<Size>1536</Size>
 		<InitiationCost>
-			<Money>2000</Money>
+			<Money>1500</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>200</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>200</Amount>
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>150</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>2</Column>
-		<Row>167</Row>
+		<Row>176</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -638,49 +642,49 @@
 		<ResearchProjectId>792</ResearchProjectId>
 		<Name>Fortschrittl. Kolonisierung 2/2(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>10560</Size>
+		<Size>9216</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -691,7 +695,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>167</Row>
+		<Row>176</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -723,17 +727,17 @@
 		<ResearchProjectId>793</ResearchProjectId>
 		<Name>Verbesserte Bewohnbarkeit 1/3(6)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>31680</Size>
+		<Size>34560</Size>
 		<InitiationCost>
-			<Money>18000</Money>
+			<Money>15000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1800</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>1800</Amount>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -744,7 +748,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>6</Column>
-		<Row>167</Row>
+		<Row>176</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -770,17 +774,17 @@
 		<ResearchProjectId>794</ResearchProjectId>
 		<Name>Verbesserte Bewohnbarkeit 2/3(7)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>95040</Size>
+		<Size>103680</Size>
 		<InitiationCost>
-			<Money>24500</Money>
+			<Money>25000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>2450</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>2500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>2450</Amount>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>2500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -791,7 +795,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>7</Column>
-		<Row>167</Row>
+		<Row>176</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -817,17 +821,17 @@
 		<ResearchProjectId>795</ResearchProjectId>
 		<Name>Verbesserte Bewohnbarkeit 3m(8)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>380160</Size>
+		<Size>414720</Size>
 		<InitiationCost>
-			<Money>32000</Money>
+			<Money>35000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>3200</Amount>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>3500</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
-					<ResourceId>78</ResourceId> <!-- Hexodorium -->
-					<Amount>3200</Amount>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>3500</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
@@ -838,7 +842,7 @@
 		<EnabledByDefault>true</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>8</Column>
-		<Row>167</Row>
+		<Row>176</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -864,52 +868,56 @@
 		<ResearchProjectId>800</ResearchProjectId>
 		<Name>Harmon. Kontinent-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>150</Row>
+		<Row>159</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -938,52 +946,56 @@
 		<ResearchProjectId>801</ResearchProjectId>
 		<Name>Harmon. Wald-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>151</Row>
+		<Row>160</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1012,52 +1024,56 @@
 		<ResearchProjectId>802</ResearchProjectId>
 		<Name>Harmon. Grasland-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>152</Row>
+		<Row>161</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1086,52 +1102,56 @@
 		<ResearchProjectId>803</ResearchProjectId>
 		<Name>Harmon. Tiefsee-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>153</Row>
+		<Row>162</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1160,52 +1180,56 @@
 		<ResearchProjectId>804</ResearchProjectId>
 		<Name>Harmon. Ozean-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>154</Row>
+		<Row>163</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1234,52 +1258,56 @@
 		<ResearchProjectId>805</ResearchProjectId>
 		<Name>Harmon. Mangrovn-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>155</Row>
+		<Row>164</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1308,52 +1336,56 @@
 		<ResearchProjectId>806</ResearchProjectId>
 		<Name>Harmon. Sumpf-Entwicklung m(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>156</Row>
+		<Row>165</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1382,52 +1414,56 @@
 		<ResearchProjectId>807</ResearchProjectId>
 		<Name>Harmon Sandwüstn-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>157</Row>
+		<Row>166</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1456,52 +1492,56 @@
 		<ResearchProjectId>808</ResearchProjectId>
 		<Name>Harmon. Felswüste-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>158</Row>
+		<Row>167</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1530,52 +1570,56 @@
 		<ResearchProjectId>809</ResearchProjectId>
 		<Name>Harmon. Savannen-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>159</Row>
+		<Row>168</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1604,52 +1648,56 @@
 		<ResearchProjectId>810</ResearchProjectId>
 		<Name>Harmonische Eis-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>160</Row>
+		<Row>169</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1678,52 +1726,56 @@
 		<ResearchProjectId>811</ResearchProjectId>
 		<Name>Harmon. Perma-Eis-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>161</Row>
+		<Row>170</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1752,52 +1804,56 @@
 		<ResearchProjectId>812</ResearchProjectId>
 		<Name>Harmon. Eis-Tundra-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>162</Row>
+		<Row>171</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1826,52 +1882,56 @@
 		<ResearchProjectId>813</ResearchProjectId>
 		<Name>Harmon. Vulkan-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>163</Row>
+		<Row>172</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1900,52 +1960,56 @@
 		<ResearchProjectId>814</ResearchProjectId>
 		<Name>Harmon. Kohlenst.-Entwicklng x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>164</Row>
+		<Row>173</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -1974,52 +2038,56 @@
 		<ResearchProjectId>815</ResearchProjectId>
 		<Name>Harmon. Schwefel-Entwicklung x(5)</Name>
 		<ImageFilename>UserInterface/Placeholder</ImageFilename>
-		<Size>5280</Size>
+		<Size>5760</Size>
 		<InitiationCost>
-			<Money>12500</Money>
+			<Money>10000</Money>
 			<Resources>
 				<ResourceQuantity>
-					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
 					<ResourceId>4</ResourceId> <!-- Argon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>5</ResourceId> <!-- Krypton -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>7</ResourceId> <!-- Silicon -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>8</ResourceId> <!-- Steel -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>9</ResourceId> <!-- Mebnar -->
-					<Amount>1250</Amount>
-				</ResourceQuantity>
-				<ResourceQuantity>
-					<ResourceId>12</ResourceId> <!-- Polymer -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 				<ResourceQuantity>
 					<ResourceId>13</ResourceId> <!-- Carbonite -->
-					<Amount>1250</Amount>
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>0</ResourceId> <!-- Emeros Crystal -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>78</ResourceId> <!-- Hexodorium -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>9</ResourceId> <!-- Mebnar -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>1</ResourceId> <!-- Nekros Stone -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>12</ResourceId> <!-- Polymer -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>7</ResourceId> <!-- Silicon -->
+					<Amount>1000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>8</ResourceId> <!-- Steel -->
+					<Amount>1000</Amount>
 				</ResourceQuantity>
 			</Resources>
 		</InitiationCost>
 		<EnabledByDefault>false</EnabledByDefault>
 		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
 		<Column>5</Column>
-		<Row>165</Row>
+		<Row>174</Row>
 		<AllowedRaceIds>
 			<RaceProbability>
 				<RaceId>5</RaceId> <!-- Ikkuro -->
@@ -2042,6 +2110,216 @@
 				<Factor>0.1</Factor>
 			</OrbTypeFactor>
 		</ColonizationSuitabilityModifiers>
+		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1039</ResearchProjectId>
+		<Name>Verbesserte Emitterfokussierung</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>768</Size>
+		<InitiationCost>
+			<Money>1500</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>4</ResourceId> <!-- Argon -->
+					<Amount>300</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>150</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>300</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>2</Column>
+		<Row>11</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>319</ResearchProjectId> <!-- Fusion Projection Beams -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<Components>
+			<Component>
+				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
+				<Level>1</Level>
+			</Component>
+			<Component>
+				<ComponentId>256</ComponentId> <!-- Fusion Beam [S] -->
+				<Level>1</Level>
+			</Component>
+			<Component>
+				<ComponentId>259</ComponentId> <!-- Fusion Beam [M] -->
+				<Level>1</Level>
+			</Component>
+			<Component>
+				<ComponentId>254</ComponentId> <!-- Fusion Beam [L] -->
+				<Level>1</Level>
+			</Component>
+		</Components>
+		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1051</ResearchProjectId>
+		<Name>Hochwertige Fusionswaffen</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>41472</Size>
+		<InitiationCost>
+			<Money>25000</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>4</ResourceId> <!-- Argon -->
+					<Amount>2500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>2500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>2500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>5000</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.5</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>7</Column>
+		<Row>11</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>486</ResearchProjectId> <!-- Advanced Fusion Weapons -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<Components>
+			<Component>
+				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
+				<Level>4</Level>
+			</Component>
+			<Component>
+				<ComponentId>256</ComponentId> <!-- Fusion Beam [S] -->
+				<Level>4</Level>
+			</Component>
+			<Component>
+				<ComponentId>259</ComponentId> <!-- Fusion Beam [M] -->
+				<Level>4</Level>
+			</Component>
+			<Component>
+				<ComponentId>254</ComponentId> <!-- Fusion Beam [L] -->
+				<Level>4</Level>
+			</Component>
+		</Components>
+		<RepeatableTechLimit>0</RepeatableTechLimit>
+	</ResearchProjectDefinition>
+	<ResearchProjectDefinition>
+		<ResearchProjectId>1054</ResearchProjectId>
+		<Name>Ultimative Fusionswaffen</Name>
+		<ImageFilename>UserInterface/Placeholder</ImageFilename>
+		<Size>165888</Size>
+		<InitiationCost>
+			<Money>35000</Money>
+			<Resources>
+				<ResourceQuantity>
+					<ResourceId>10</ResourceId> <!-- Aculon -->
+					<Amount>7000</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>4</ResourceId> <!-- Argon -->
+					<Amount>3500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>11</ResourceId> <!-- Cuprica -->
+					<Amount>3500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>5</ResourceId> <!-- Krypton -->
+					<Amount>3500</Amount>
+				</ResourceQuantity>
+				<ResourceQuantity>
+					<ResourceId>6</ResourceId> <!-- Tyderios -->
+					<Amount>7000</Amount>
+				</ResourceQuantity>
+			</Resources>
+		</InitiationCost>
+		<AdditionalRequirements>
+			<ResearchBonusType>ResearchWeapons</ResearchBonusType>
+			<ResearchBonusAmount>0.5</ResearchBonusAmount>
+		</AdditionalRequirements>
+		<EnabledByDefault>true</EnabledByDefault>
+		<ProjectAppearanceProbability>1</ProjectAppearanceProbability>
+		<Column>8</Column>
+		<Row>11</Row>
+		<AllowedRaceIds>
+			<RaceProbability>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+				<Probability>1</Probability>
+			</RaceProbability>
+		</AllowedRaceIds>
+		<PrerequisiteProjects>
+			<ResearchPath>
+				<ResearchProjectId>1051</ResearchProjectId> <!-- Superior Fusion Weapons -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>5</RaceId> <!-- Ikkuro -->
+			</ResearchPath>
+		</PrerequisiteProjects>
+		<ParentProjectsMinimumPathCount>0</ParentProjectsMinimumPathCount>
+		<PrerequisiteProjectsMinimumPathCount>0</PrerequisiteProjectsMinimumPathCount>
+		<Components>
+			<Component>
+				<ComponentId>252</ComponentId> <!-- Fusion Beam [Ftr] -->
+				<Level>5</Level>
+			</Component>
+			<Component>
+				<ComponentId>256</ComponentId> <!-- Fusion Beam [S] -->
+				<Level>5</Level>
+			</Component>
+			<Component>
+				<ComponentId>259</ComponentId> <!-- Fusion Beam [M] -->
+				<Level>5</Level>
+			</Component>
+			<Component>
+				<ComponentId>254</ComponentId> <!-- Fusion Beam [L] -->
+				<Level>5</Level>
+			</Component>
+		</Components>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
 	</ResearchProjectDefinition>
 </ArrayOfResearchProjectDefinition>

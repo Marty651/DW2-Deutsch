@@ -3,25 +3,25 @@
 
 Die ursprünglichen Übersetzungen bis zur Version 1.0.8.6 stammen von Amalek. Mit freundlicher Genehmigung von ihm und von MatrixGames stellen wir hier für die Folgeversionen und für DLCs Deutsch-Patches bereit.
 
-<h2>Downloads für Version 1.3.8.4:</h2>
+<h2>Downloads für Version 1.3.8.8:</h2>
 
-Deutsche Dateien für Version 1.3.8.4:
-[Deutsch 1.3.8.4 v3.1](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_v3.1.zip)
+Deutsche Dateien für Version 1.3.8.8:
+[Deutsch 1.3.8.8 v3.2](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_v3.2.zip)
 
-Deutsche Dateien für DLC Ikkuro & Dhayut (Release-Version 1.3.8.4):
-[DLC I&D v2.3](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_DLC_Ikkuro_and_Dhayut_v2.3.zip)
+Deutsche Dateien für DLC Ikkuro & Dhayut (Release-Version 1.3.8.8):
+[DLC I&D v2.4](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_DLC_Ikkuro_and_Dhayut_v2.4.zip)
 
-Deutsche Dateien für DLC Quameno & Gizurean (Release-Version 1.3.8.4):
-[DLC Q&G v2.0](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_DLC_Quameno_and_Gizureans_v2.0.zip)
+Deutsche Dateien für DLC Quameno & Gizurean (Release-Version 1.3.8.8):
+[DLC Q&G v2.1](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_DLC_Quameno_and_Gizureans_v2.1.zip)
 
-Deutsche Dateien für DLC Return of the Shakturi (Release-Version 1.3.8.4):
-[DLC RotS v1.7](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_DLC_Return_of_the_Shakturi_v1.7.zip)
+Deutsche Dateien für DLC Return of the Shakturi (Release-Version 1.3.8.8):
+[DLC RotS v1.8](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_DLC_Return_of_the_Shakturi_v1.8.zip)
 
-Deutsche Dateien für DLC Atuuk & Wekkarus (Release-Version 1.3.8.4):
-[DLC A&W v1.1](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_DLC_Atuuk_and_Wekkarus_v1.1.zip)
+Deutsche Dateien für DLC Atuuk & Wekkarus (Release-Version 1.3.8.8):
+[DLC A&W v1.2](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_DLC_Atuuk_and_Wekkarus_v1.2.zip)
 
-Deutsche Dateien für DLC Shadows Rising (Release-Version 1.3.8.4):
-[DLC SR v1.0](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.4-(2026.10.29)/DW2-Deutsch_1.3.8.4_DLC_Shadows_Rising_v1.0.zip)
+Deutsche Dateien für DLC Shadows Rising (Release-Version 1.3.8.8):
+[DLC SR v1.1](https://github.com/Marty651/DW2-Deutsch/releases/download/v.1.3.8.8-(2026.12.14)/DW2-Deutsch_1.3.8.8_DLC_Shadows_Rising_v1.1.zip)
 
 Hinweis: Vor allem bei den DLC wurden Maschinenübersetzungen verwendet. Kann gut sein, dass da mal etwas gar nicht passt. Seid bitte nicht zu streng. :-)
 
